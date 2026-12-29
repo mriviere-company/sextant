@@ -1,4 +1,6 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Sextant Review</title>
+<meta name="claude:search" content="Page de relecture d'un jeu d'évaluation : une question à la fois, avec sa réponse de référence et les sections du wiki qui y répondent. On garde, corrige ou rejette chaque question, avec un filtre pour les questions à revalider, à relire ou déjà relues. Pensée pour le téléphone, comme une pile de cartes à valider.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
@@ -164,7 +166,7 @@ const CHANGES = {
   rejected_wrong_answer: "Tu l'avais rejetée (réponse fausse) : la réponse a été régénérée sur le nouveau wiki.",
   answer_not_verified: "Une vérification affirmation par affirmation ne retrouve pas toute ta réponse dans le nouveau wiki (chiffre, nom, cause ou condition).",
   new_unanswerable: "Nouvelle question sans réponse, rédigée sur le nouveau wiki.",
-  wiki_updated: "Le wiki a encore changé (DEFCON du glossaire, bonus des objectifs du jour : commit 4da9931) : réponse régénérée. En jeu, ce bonus ne sera versé qu'après le déploiement de cette version.",
+  wiki_updated: "Le wiki a changé depuis la réponse proposée : réponse régénérée sur le wiki en ligne.",
 };
 const REASONS = { bad_question: "Question mal posée", wrong_answer: "Réponse fausse ou incomplète", wiki_answers: "Le wiki répond en fait", duplicate: "Doublon", unrealistic: "Hors sujet ou irréaliste", other: "Autre" };
 const ROLES = { source: "source", judge: "ajoutée par le juge", found: "le juge pense qu'elle répond" };
@@ -531,3 +533,5 @@ window.addEventListener("hashchange", () => {
   render();
 })();
 </script>
+
+</body></html>
