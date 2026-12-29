@@ -14,7 +14,7 @@ with citations that are checked in code (phase 3). Evaluating the answers (phase
 
 ## The corpus
 
-The official game wiki: **74 articles in 6 languages** (French, English, German, Spanish,
+The official game wiki: **77 articles in 6 languages** (French, English, German, Spanish,
 Portuguese, Russian), each split on its `<h2>` sections so that a citation links straight to
 `areauniverse.com/wiki/<slug>#<section>`. Section anchors are translated, but every article
 has the same section layout in all six languages, so one passage can be referenced across
@@ -22,8 +22,8 @@ languages — the basis for cross-lingual evaluation. Figures:
 [`corpus/processed/stats.json`](corpus/processed/stats.json).
 
 **The wiki was rewritten on 2026-11-20** (Area-Reborn `b2cdaa9`: every article audited against
-the game's code, a new FAQ) and keeps following the game (latest snapshot: `1ba62830`,
-2026-12-28, with a new article on random events). The corpus follows it; the evaluation set is being migrated
+the game's code, a new FAQ) and keeps following the game (latest snapshot: `6867492c`,
+2026-12-28, a second full audit with four new articles). The corpus follows it; the evaluation set is being migrated
 ([`eval/dataset/MIGRATION_V2.md`](eval/dataset/MIGRATION_V2.md)), and the phase 1 and 2 figures
 below describe the previous snapshot (`ef59d47`) until they are re-run. The LLM judges that
 label the set are chosen by measurement, not by default ([`eval/LLM_MODELS.md`](eval/LLM_MODELS.md)).
