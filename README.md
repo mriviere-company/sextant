@@ -116,6 +116,11 @@ make bench-retrieval   # once eval/dataset/questions.jsonl exists
 make serve             # HTTP API on 127.0.0.1:8000 (SEXTANT_LLM_PROVIDER=fake by default)
 ```
 
+The embedding models come from Hugging Face on first use. If its anonymous API answers 429
+(shared addresses hit the limit), fetch the files with `huggingface_hub.hf_hub_download`
+into `/tmp/fastembed_cache` and run with `HF_HUB_OFFLINE=1`; file names per model are in
+`fastembed`'s model list.
+
 ## Next
 
 Evaluating the answers (phase 4): citation and refusal checks, then an LLM judge calibrated
