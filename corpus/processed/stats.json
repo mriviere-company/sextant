@@ -11,48 +11,48 @@
   ],
   "languages": {
     "de": {
-      "articles": 73,
-      "chunks": 428,
+      "articles": 74,
+      "chunks": 441,
       "max_chunk_words": 297,
-      "sections": 401,
-      "words": 48828
+      "sections": 410,
+      "words": 52310
     },
     "en": {
-      "articles": 73,
-      "chunks": 430,
+      "articles": 74,
+      "chunks": 444,
       "max_chunk_words": 300,
-      "sections": 401,
-      "words": 50985
+      "sections": 410,
+      "words": 54698
     },
     "es": {
-      "articles": 73,
-      "chunks": 431,
+      "articles": 74,
+      "chunks": 445,
       "max_chunk_words": 300,
-      "sections": 401,
-      "words": 53664
+      "sections": 410,
+      "words": 57527
     },
     "fr": {
-      "articles": 73,
-      "chunks": 432,
+      "articles": 74,
+      "chunks": 446,
       "max_chunk_words": 299,
-      "sections": 401,
-      "words": 54779
+      "sections": 410,
+      "words": 58794
     },
     "pt": {
-      "articles": 73,
-      "chunks": 431,
-      "max_chunk_words": 294,
-      "sections": 401,
-      "words": 52530
+      "articles": 74,
+      "chunks": 445,
+      "max_chunk_words": 298,
+      "sections": 410,
+      "words": 56314
     },
     "ru": {
-      "articles": 73,
-      "chunks": 423,
-      "max_chunk_words": 295,
-      "sections": 401,
-      "words": 44320
+      "articles": 74,
+      "chunks": 434,
+      "max_chunk_words": 300,
+      "sections": 410,
+      "words": 47374
     }
   },
   "max_words_per_chunk": 300,
-  "total_chunks": 2575
+  "total_chunks": 2655
 }

@@ -9,8 +9,10 @@ from sextant.eval.migration import (
     migrate_candidate,
     parse_reassessment,
     remap,
+    remap_candidate,
     restore_candidate,
     second_opinion,
+    section_map_from_chunks,
     touched,
     touched_sections,
 )
@@ -244,3 +246,19 @@ def test_a_confirmed_v1_answer_is_restored_and_carried_only_if_reviewed() -> Non
     assert unreviewed.status == "to_review"
     edited = restore_candidate(current, original, _review("edit", reference_answer="Corrigée."))
     assert edited.reference_answer == "Corrigée."
+
+
+def test_inserted_section_moves_the_refs_after_it() -> None:
+    def chunk(index: int, anchor: str) -> Chunk:
+        return _chunk(f"fr:fleet#{anchor}:0", index, anchor).model_copy(
+            update={"section_anchor": anchor}
+        )
+
+    old = [chunk(0, "intro"), chunk(1, "envoyer"), chunk(2, "rappel")]
+    new = [chunk(0, "intro"), chunk(1, "nouveau"), chunk(2, "envoyer"), chunk(3, "rappel")]
+    smap = section_map_from_chunks(old, new)
+    assert smap == {"fleet#0": 0, "fleet#1": 2, "fleet#2": 3}
+    moved = remap_candidate(_candidate(relevant=(_ref(1),), sources=(_ref(1),)), smap)
+    assert (moved.relevant, moved.sources) == ((_ref(2),), (_ref(2),))
+    unmoved = _candidate(relevant=(_ref(0),), sources=(_ref(0),))
+    assert remap_candidate(unmoved, smap) is unmoved

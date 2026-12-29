@@ -13,7 +13,7 @@ Sextant répond aux questions des joueurs d'Area Universe à partir du wiki offi
 
 Pourquoi ce corpus :
 - **Il t'appartient et il est déjà public** (areauniverse.com/wiki) : on peut le publier dans un dépôt public sans question de licence.
-- **Il est multilingue** : 73 articles en 6 langues (fr, en, de, es, pt, ru), environ 50 000 mots par langue depuis la réécriture du 2026-11-20, avec titre, catégorie, tags, résumé, articles liés et sections ancrées (`<h2 id="…">`). Les citations peuvent pointer vers `areauniverse.com/wiki/<slug>#<section>`.
+- **Il est multilingue** : 74 articles en 6 langues (73 avant l'article sur les évènements aléatoires, décembre 2026) (fr, en, de, es, pt, ru), environ 50 000 mots par langue depuis la réécriture du 2026-11-20, avec titre, catégorie, tags, résumé, articles liés et sections ancrées (`<h2 id="…">`). Les citations peuvent pointer vers `areauniverse.com/wiki/<slug>#<section>`.
 - **Il a de vrais utilisateurs** : intégré au jeu (phase 6), Sextant servira de vrais joueurs, et l'entité `WikiFeedback` (vote utile / pas utile par article) existe déjà pour mesurer l'usage réel.
 
 ## 2. Architecture cible

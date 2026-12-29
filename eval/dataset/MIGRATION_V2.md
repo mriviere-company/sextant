@@ -267,6 +267,32 @@ languages) was compared with the corpus: titles and bodies are identical, whites
 A first check, after an earlier deployment, had found the build older than `f8e93c1a` and
 the old merchant wording still served.
 
+## Main `1ba62830` (December updates, 2026-12-29; written before the stage ran)
+
+A month of game changes reached the wiki: corpus refreshed from Area-Reborn `main`
+(`1ba62830`, 2026-12-28), 74 articles and 410 sections per language, 2,655 chunks. Against
+`f8e93c1a`, by French anchor: one new article, `random_events` (eight sections: seven random
+events, with their conditions); one section inserted in the middle of an article,
+`ranking#medailles` (season medals), which moves `ranking#consulter` and `ranking#utilite`
+down one place; 53 existing sections rewritten (alliance research, notifications and the
+Discord alert, events, game modes and end of server, objectives moved out of the menu,
+moderation, reports…); nothing removed.
+
+The previous chunks are rebuilt from the committed snapshot (`chunks.jsonl` is not
+committed). The update stage now also moves section references by French anchor before
+anything else (`section_map_from_chunks`): q153 and q282 cited `ranking#1` and now cite
+`ranking#2`, the same section. No decision taken on v2 cites a moved section.
+
+Candidates re-assessed: the 79 citing a changed or moved section, and, with `--also`, the 35
+unanswerable ones, since a new article or a rewritten section may now answer them. Same
+rules as before: an answer kept only if the re-assessment and both strict checks back it.
+Probes p12 (the Discord alert now also needs a friendly radar) and p17 (seven dated events,
+plus seven random ones) are updated, and p25 (meteor shower) and p26 (where the day's
+objectives are, now that they left the menu) added.
+
+The response cache (`eval/.llm-cache`) was not committed and did not survive the move to a
+new machine: every call of this update is new.
+
 ## Models (2026-11-20, before steps 4 and the answer check ran)
 
 Steps 1 to 3 ran with `deepseek-v4-pro` for every call. From step 4 on, each call uses the

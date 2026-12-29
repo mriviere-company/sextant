@@ -160,6 +160,22 @@ def remap(refs: Sequence[SectionRef], smap: Mapping[str, int | None]) -> tuple[S
     return tuple(out)
 
 
+def section_map_from_chunks(old: Sequence[Chunk], new: Sequence[Chunk]) -> dict[str, int | None]:
+    """Map each old section `slug#index` to its new index by French anchor (None if gone)."""
+    before = {(c.slug, c.section_index): c.section_anchor for c in old if c.lang == "fr"}
+    after = {(c.slug, c.section_anchor): c.section_index for c in new if c.lang == "fr"}
+    return {section_key(slug, i): after.get((slug, a)) for (slug, i), a in before.items()}
+
+
+def remap_candidate(candidate: Candidate, smap: Mapping[str, int | None]) -> Candidate:
+    """Move a candidate's section references to their new positions."""
+    fields = ("relevant", "sources", "judge_added", "judge_found")
+    moved = {f: remap(getattr(candidate, f), smap) for f in fields}
+    if all(moved[f] == getattr(candidate, f) for f in fields):
+        return candidate
+    return candidate.model_copy(update=moved)
+
+
 # --- 2. re-assessment ----------------------------------------------------------------------
 
 
@@ -697,7 +713,7 @@ def main(argv: list[str] | None = None) -> int:  # noqa: PLR0912, PLR0915 — on
 
 
 def _update(
-    old_chunks: Path,
+    old_chunks_path: Path,
     also: set[str],
     workers: int,
     *,
@@ -712,8 +728,14 @@ def _update(
 
     revision = _revision()
     chunks = load_chunks()
-    sections = touched_sections(load_chunks(old_chunks), chunks)
-    current = read_jsonl(DATASET / "candidates.jsonl", Candidate)
+    old_chunks = load_chunks(old_chunks_path)
+    sections = touched_sections(old_chunks, chunks)
+    smap = section_map_from_chunks(old_chunks, chunks)
+    current = [
+        remap_candidate(c, smap) for c in read_jsonl(DATASET / "candidates.jsonl", Candidate)
+    ]
+    moved = sorted(k for k, v in smap.items() if v is not None and int(k.split("#")[1]) != v)
+    print(f"sections moved: {moved}; removed: {sorted(k for k, v in smap.items() if v is None)}")
     originals = {c.id: c for c in read_jsonl(V1 / "candidates.jsonl", Candidate)}
     reviews = {r.id: r for r in read_jsonl(V1 / "reviews.jsonl", Review)}
     base = {

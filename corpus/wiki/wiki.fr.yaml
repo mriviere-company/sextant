@@ -17,7 +17,7 @@ article:
 
 categories: '{"beginner":"Premiers pas","economy":"Économie","fleet":"Flottes","combat":"Combat","planet":"Planètes","alliance":"Alliances","progression":"Progression","events":"Événements"}'
 
-article_slugs: "getting_started,interface_guide,resources_intro,bitcoin_economy,first_buildings,first_fleet,first_combat,tips,reports,notifications,glossary,resources,buildings,research,workers_scientists,market,recycling,daily_report,exchange,fleet_creation,ship_types,ship_customization,fleet_missions,fleet_movement,fleet_management,espionage,spatial_combat,invasion,raid,nuclear,defense,embargo,combat_stats,battle_reports,combat_simulator,colonization,planet_types,planet_management,planet_abandon,galaxy_navigation,radar_jammer,moon,alliance_basics,alliance_grades,diplomacy,alliance_treasury,political_system,alliance_research,salon,leveling,war_points,quests,ranking,heroes,secondary_heroes,items,prison,prison_escape,arena,login_bonus,game_over,achievements,game_modes,cthulhus,events,alliance_arena,ia_bots,cthulhu_prophecies,alliance_improvements,alliance_construction_help,account_deletion,moderation_blocking,faq"
+article_slugs: "getting_started,interface_guide,resources_intro,bitcoin_economy,first_buildings,first_fleet,first_combat,tips,reports,notifications,glossary,resources,buildings,research,workers_scientists,market,recycling,daily_report,exchange,fleet_creation,ship_types,ship_customization,fleet_missions,fleet_movement,fleet_management,espionage,spatial_combat,invasion,raid,nuclear,defense,embargo,combat_stats,battle_reports,combat_simulator,colonization,planet_types,planet_management,planet_abandon,galaxy_navigation,radar_jammer,moon,alliance_basics,alliance_grades,diplomacy,alliance_treasury,political_system,alliance_research,salon,leveling,war_points,quests,ranking,heroes,secondary_heroes,items,prison,prison_escape,arena,login_bonus,game_over,achievements,game_modes,cthulhus,events,alliance_arena,ia_bots,cthulhu_prophecies,random_events,alliance_improvements,alliance_construction_help,account_deletion,moderation_blocking,faq"
 
 articles:
     moderation_blocking:
@@ -34,14 +34,14 @@ articles:
             <h2 id="signaler">Signaler un message</h2>
             <p>Chaque message d'un autre joueur dans les salons, et chaque message privé reçu (sauf ceux envoyés en anonyme), porte une icône <strong>drapeau</strong>. Un clic ouvre le choix du motif : <strong>Insultes / Harcèlement</strong>, <strong>Spam</strong> ou <strong>Autre contenu inapproprié</strong>. Le signalement part à l'équipe de modération, avec une copie du message.</p>
             <p>Un joueur peut aussi être signalé depuis son profil, bouton <strong>Signaler</strong> : Multicompte, Insultes / Harcèlement, Triche, Spam ou Autre.</p>
-            <p>Limites : <strong>trois signalements par jour</strong> (le compteur repart à minuit, heure de Paris) et <strong>un seul signalement par joueur, définitivement</strong>, qu'il passe par un drapeau ou par son profil. Au-delà, le jeu affiche « Vous avez déjà signalé ce joueur, ou atteint la limite quotidienne de signalements ».</p>
+            <p>Limites : <strong>trois signalements par jour</strong> (le compteur repart à minuit, heure de Paris) et <strong>un seul signalement par joueur, définitivement</strong>, qu'il passe par un drapeau ou par son profil. Signaler à nouveau un joueur déjà signalé n'ajoute rien : le jeu confirme simplement l'envoi. Une fois la limite du jour atteinte, il affiche « Vous avez déjà signalé ce joueur, ou atteint la limite quotidienne de signalements ».</p>
 
             <h2 id="moderation">Ce que fait la modération</h2>
             <p>Un signalement ne déclenche aucune sanction automatique : chacun est examiné par l'équipe de modération, qui voit aussi qui l'a envoyé. Multiplier les signalements contre un joueur ne suffit donc pas à le faire sanctionner, et un signalement abusif n'a aucun effet direct sur la personne visée.</p>
             <p>Selon la gravité, la modération peut interdire à un joueur, pour une durée donnée, d'écrire dans les salons et par message privé, ou bannir son compte.</p>
 
             <h2 id="bloquer">Bloquer un joueur</h2>
-            <p>Le bouton <strong>Bloquer</strong> du profil d'un joueur masque immédiatement tous ses messages dans les salons de discussion et empêche tout échange de messages privés, dans les deux sens. Le blocage vise son compte : il vaut sur tous les serveurs où vous le croisez.</p>
+            <p>Le bouton <strong>Bloquer</strong> du profil d'un joueur masque immédiatement tous ses messages dans les salons de discussion et empêche tout échange de messages privés, dans les deux sens. Le blocage vise son compte : il vaut sur tous les serveurs où vous le croisez. Les messages privés anonymes déjà reçus restent affichés, quel que soit leur auteur : le blocage ne les masque pas.</p>
             <p>La liste des joueurs bloqués se gère dans <strong>Options</strong> (section « Joueurs bloqués ») : chaque joueur peut y être débloqué à tout moment avec le bouton <strong>Débloquer</strong>.</p>
     getting_started:
         title: "Premiers pas"
@@ -107,7 +107,7 @@ articles:
             <ul>
                 <li><strong>Bitcoins positifs</strong> : chaque jour à <strong>18h59 (heure de Paris)</strong>, soit 17h59 UTC en hiver et 16h59 UTC en été, un bilan calcule vos revenus et vos coûts d'entretien. Si votre solde passe en négatif, c'est le <strong>Game Over économique</strong> : vous perdez toutes vos flottes et tous vos vaisseaux, et votre solde repart à 125&nbsp;000 Bitcoins (vous gardez vos planètes et vos bâtiments).</li>
                 <li><strong>Stockage</strong> : si vos entrepôts sont pleins, la production s'arrête. Construisez des stocks en conséquence.</li>
-                <li><strong>Quêtes journalières</strong> : 3 quêtes par jour (page <em>Objectifs</em>), chacune récompensée en points de guerre, et un bonus égal à leur récompense moyenne si vous les accomplissez toutes.</li>
+                <li><strong>Quêtes journalières</strong> : 3 quêtes par jour (page <em>Objectifs</em>, depuis la Vue d'ensemble), chacune récompensée en points de guerre, et un bonus égal à leur récompense moyenne si vous les accomplissez toutes.</li>
             </ul>
 
             <h2 id="protection-debutant">La protection des débutants</h2>
@@ -116,10 +116,12 @@ articles:
             <ul>
                 <li><strong>7 jours</strong> se sont écoulés depuis la création de votre commandant.</li>
                 <li>Vous possédez une <strong>4e planète</strong> (vos lunes ne comptent pas).</li>
-                <li>Vous envoyez vous-même une <strong>mission offensive</strong> (pillage, invasion ou frappe nucléaire) : vous renoncez alors immédiatement à votre protection.</li>
+                <li>Vous envoyez vous-même une <strong>mission offensive</strong> (pillage, invasion ou frappe nucléaire), y compris pour libérer une base Cthulhu ou alien : vous renoncez alors immédiatement à votre protection.</li>
+                <li>Vous lancez un <strong>pillage</strong> ou une <strong>invasion</strong> depuis l'orbite d'une planète, après confirmation : votre protection prend fin aussitôt.</li>
                 <li>Vous activez le <strong>mode attaque</strong> d'une de vos flottes.</li>
             </ul>
-            <p>Dans les deux derniers cas, une fenêtre de confirmation vous prévient avant. Profitez de cette période pour monter une économie et une défense solides avant de vous lancer dans la bataille.</p>
+            <p>Dans les trois derniers cas, une fenêtre de confirmation vous prévient avant. Profitez de cette période pour monter une économie et une défense solides avant de vous lancer dans la bataille.</p>
+            <p>Tant que vous êtes protégé, la flotte d'un autre joueur en orbite de l'une de vos planètes ne peut pas y passer en mode attaque, et si elle y est déjà en mode attaque, elle n'y déclenche aucun combat. Une horde Cthulhu, elle, reste combattue par vos flottes.</p>
 
     interface_guide:
         title: "Comprendre l'interface"
@@ -260,7 +262,7 @@ articles:
             <ul>
                 <li><strong>Travailleurs</strong> — votre source principale. Au rapport journalier, chaque travailleur présent sur vos planètes rapporte <strong>0,5 Bitcoin</strong> : 10&nbsp;000 travailleurs = 5&nbsp;000 Bitcoins par jour, les 50&nbsp;000 travailleurs de votre planète de départ = 25&nbsp;000 Bitcoins par jour, avant les taxes d'alliance et de paix. Les travailleurs embarqués dans une flotte ne rapportent rien.</li>
                 <li><strong>Vente aux marchands</strong> — livrez-leur du niobium, de l'eau, de l'uranium, et même des travailleurs ou des troupes, ou utilisez la vente en un clic de la page <strong>Planètes</strong> (voir <a href="/wiki/market">Marché et marchands</a>).</li>
-                <li><strong>Points de Guerre</strong> — gagnés notamment avec les quêtes journalières, ils s'échangent sur la page <strong>Objectifs</strong> : 1 PDG = 1 Bitcoin.</li>
+                <li><strong>Points de Guerre</strong> — gagnés notamment avec les quêtes journalières, ils s'échangent sur la page <strong>Objectifs</strong> (ligne « Vos objectifs » de la Vue d'ensemble) : 1 PDG = 1 Bitcoin.</li>
                 <li><strong>Bonus de connexion</strong> — une somme à chaque première connexion du jour, multipliée si vous enchaînez les jours consécutifs.</li>
                 <li><strong>Pillage</strong> — les raids rapportent du niobium, de l'eau et de l'uranium, que vous pouvez revendre.</li>
             </ul>
@@ -389,6 +391,7 @@ articles:
                     </ul>
                 </li>
             </ol>
+            <p><strong>Raccourci</strong> : dès que des vaisseaux attendent au sol, un <strong>+</strong> apparaît sur l'entrée <strong>Flottes</strong> du menu et un bouton <strong>Créer une nouvelle flotte</strong> sur la page <strong>Chantier spatial</strong>. Tous deux ouvrent la même fenêtre de création, puis vous amènent directement sur la page de la nouvelle flotte.</p>
             <p>Le carburant se paie en <strong>Bitcoins</strong>, au départ (voir l'article <em>Déplacement et distance</em>). Les missions sont détaillées dans l'article <em>Types de missions</em>.</p>
 
             <h2 id="premiers-vaisseaux">Les bons vaisseaux pour débuter</h2>
@@ -471,7 +474,7 @@ articles:
             <h2 id="social">Social</h2>
             <ul>
                 <li><strong>Rejoignez une alliance rapidement</strong> : +20&nbsp;% de production de niobium, d'eau et de rations, accès à la diplomatie et aux recherches d'alliance.</li>
-                <li><strong>Complétez vos quêtes journalières</strong> (page <em>Objectifs</em>) : chacune rapporte des points de guerre (PDG), et les accomplir toutes rapporte en plus leur récompense moyenne au rapport suivant.</li>
+                <li><strong>Complétez vos quêtes journalières</strong> (page <em>Objectifs</em>, depuis la Vue d'ensemble) : chacune rapporte des points de guerre (PDG), et les accomplir toutes rapporte en plus leur récompense moyenne au rapport suivant.</li>
                 <li><strong>Discutez dans le salon d'alliance</strong> : coordonner deux attaques vaut mieux qu'en tenter une seule.</li>
                 <li><strong>Connectez-vous chaque jour</strong> : le bonus de connexion monte en flèche avec la série de 7 jours consécutifs.</li>
                 <li><strong>Activez les notifications push</strong> : vous saurez dès qu'une flotte ennemie fonce sur vous.</li>
@@ -823,7 +826,7 @@ articles:
             <p>Les scientifiques servent à augmenter votre <strong>vitesse de recherche</strong>. Elle vaut 1 au départ, et la durée d'une recherche est divisée par cette vitesse (vitesse 2 = recherches deux fois plus rapides). Comment elle évolue :</p>
             <ul>
                 <li>Elle progresse par <strong>paliers entiers</strong>. Les scientifiques arrivent au fil de leur formation, et une arrivée ne fait gagner un palier que si elle compte <strong>au moins 5&nbsp;000 scientifiques à la fois</strong>. Des arrivées plus petites ne changent pas la vitesse : en pratique, recruter quelques centaines de scientifiques ne raccourcit pas vos recherches.</li>
-                <li>La recherche d'alliance « Mobilisation scientifique » (Balance des Mondes) ajoute 0,1 de vitesse par niveau ; mais la prochaine arrivée de scientifiques arrondit la vitesse à l'entier le plus proche.</li>
+                <li>La recherche d'alliance « Mobilisation scientifique » (Balance des Mondes) ajoute 0,1 de vitesse par niveau, en plus des paliers des scientifiques : les arrivées de scientifiques ne l'arrondissent pas, et il disparaît quand vos recherches politiques retombent à zéro (départ de l'alliance).</li>
                 <li>La durée d'une recherche est fixée à son lancement : un gain de vitesse ne profite qu'aux recherches lancées ensuite.</li>
             </ul>
 
@@ -899,7 +902,7 @@ articles:
             <p>Plutôt que laisser vos stocks saturer, vendez régulièrement : envoyez un cargo bien rempli (le carburant se paie en Bitcoins, mieux vaut un gros chargement que plusieurs petits) ou utilisez la vente en un clic pour financer vos recherches ou votre armée.</p>
 
             <h2 id="points-de-guerre">Échanger ses Points de Guerre</h2>
-            <p>La page <strong>Objectifs</strong>, qui liste vos quêtes du jour, permet aussi de dépenser vos Points de Guerre : <strong>1 PDG = 1 Bitcoin</strong>, <strong>2 Légionnaires</strong> ou <strong>10 travailleurs</strong>, livrés sur la planète de votre choix dans la limite de ses plafonds.</p>
+            <p>La page <strong>Objectifs</strong> (ligne « Vos objectifs » de la Vue d'ensemble), qui liste vos quêtes du jour, permet aussi de dépenser vos Points de Guerre : <strong>1 PDG = 1 Bitcoin</strong>, <strong>2 Légionnaires</strong> ou <strong>10 travailleurs</strong>, livrés sur la planète de votre choix dans la limite de ses plafonds.</p>
 
     recycling:
         title: "Recyclage"
@@ -996,7 +999,7 @@ articles:
             </ul>
 
             <h2 id="quetes">Les quêtes journalières</h2>
-            <p>Le rapport journalier <strong>renouvelle vos 3 quêtes</strong> du jour : celles de la veille que vous n'avez pas terminées disparaissent. Si vous les aviez toutes accomplies, il vous verse aussi un bonus égal à leur récompense moyenne. Retrouvez-les dans la page <strong>Objectifs</strong> (voir <a href="/wiki/quests">Quêtes journalières</a>).</p>
+            <p>Le rapport journalier <strong>renouvelle vos 3 quêtes</strong> du jour : celles de la veille que vous n'avez pas terminées disparaissent. Si vous les aviez toutes accomplies, il vous verse aussi un bonus égal à leur récompense moyenne. Retrouvez-les dans la page <strong>Objectifs</strong> (ligne « Vos objectifs » de la Vue d'ensemble ; voir <a href="/wiki/quests">Quêtes journalières</a>).</p>
 
             <h2 id="danger">Le danger à surveiller</h2>
             <p>Si votre solde tombe <strong>en négatif</strong> après le rapport, c'est le <strong>Game Over économique</strong> : toutes vos flottes et tous les vaisseaux au sol de vos planètes sont perdus, et votre solde est remis à 125&nbsp;000 Bitcoins (vos planètes, bâtiments et recherches ne bougent pas). Un rapport « Faillite imminente » vous prévient à l'avance, au plus une fois par jour.</p>
@@ -1058,6 +1061,7 @@ articles:
                 <li>Charger des <strong>ressources</strong> (onglet <strong>Fret</strong>), quand la flotte est sur une de vos planètes.</li>
                 <li>Embarquer des <strong>Légionnaires</strong> ou des Mechas (onglet <strong>Fret</strong>) pour un raid ou une invasion : chaque Légionnaire occupe 1 place de soute, chaque Mecha 500, et ce sont les barges qui les débarquent.</li>
             </ul>
+            <p><strong>Raccourci</strong> : dès que des vaisseaux attendent au sol, un <strong>+</strong> apparaît sur l'entrée <strong>Flottes</strong> du menu et un bouton <strong>Créer une nouvelle flotte</strong> sur la page <strong>Chantier spatial</strong>. Tous deux ouvrent la même fenêtre de création, puis vous amènent directement sur la page de la nouvelle flotte.</p>
 
             <h2 id="envoyer">Étape 3 — Envoyer la flotte</h2>
             <ol>
@@ -1468,6 +1472,7 @@ articles:
             <p>Dès qu'une flotte marquée <strong>[Attaque]</strong> partage sa position (Galaxie:Secteur:Position) avec une flotte ennemie, le combat est programmé <strong>5 minutes</strong> plus tard ; d'ici là, personne ne peut plus changer le mode attaque de ses flottes. Vos flottes présentes au même endroit fusionnent d'abord en une seule armada.</p>
             <p>Toutes les flottes sur place sont réparties en <strong>deux camps</strong> selon la diplomatie : votre alliance et les alliances liées à elle par une Alliance défensive d'un côté, l'ennemi et les siennes de l'autre ; une alliance liée par un Pacte de non-agression au camp adverse reste à l'écart. Un camp sans la moindre arme de vaisseau (cargos, recycleurs, sondes, troupes seules) ne livre pas bataille : il est détruit, et le rapport le mentionne.</p>
             <p><strong>Alliances en guerre, personne d'armé</strong> — deux flottes d'alliances en guerre qui se croisent en orbite ne déclenchent un combat que si l'une des deux au moins porte des armes de vaisseau. Deux flottes entièrement désarmées (cargos, sondes, recycleurs) qui se croisent ne se battent tout simplement pas&nbsp;: vos flottes ne sont pas immobilisées et personne n'est averti pour rien.</p>
+            <p><strong>Quand le mode attaque ne déclenche rien</strong> — le mode attaque d'une flotte s'active en orbite, jamais en vol, et jamais au-dessus de la planète d'un débutant protégé. La flotte d'un joueur en mode attaque, ou d'une alliance en guerre, ne déclenche aucun combat sur la planète d'un débutant protégé, ni sur la planète d'un autre joueur pendant le cessez-le-feu de Search &amp; Destroy, et aucun combat ne s'engage dans un secteur en délai en Battle Royale. Le propriétaire, lui, peut toujours défendre sa propre planète (hors secteur en délai), et une horde Cthulhu reste combattue chez un débutant.</p>
             <p><strong>Cas des raids et invasions</strong> — quand cette bataille est déclenchée par un raid ou une invasion contre une planète gardée (voir les articles <em>Invasion de planète</em> et <em>Raids (pillage)</em>), c'est ce déclenchement lui-même qui pose le marqueur <strong>[Attaque]</strong> sur votre flotte assaillante. Il n'est jamais retiré ensuite&nbsp;: une flotte de raid ou d'invasion qui survit reste donc marquée hostile — les tourelles en mode attaque pourront l'engager plus tard, et elle sera reprise dans la détection du prochain combat spatial dès qu'elle croisera un ennemi.</p>
 
             <h2 id="puissance">La puissance d'un camp</h2>
@@ -1550,6 +1555,8 @@ articles:
                 <li>Avoir des <strong>barges</strong> et des <strong>Légionnaires</strong> à bord de la flotte.</li>
                 <li>La cible doit être une planète habitée d'un autre joueur : pas un marchand, pas un membre de votre alliance, ni une alliance avec laquelle vous avez une Alliance défensive, un Pacte de non-agression ou un Accord de paix.</li>
                 <li>La cible ne doit pas être protégée par le statut de débutant. Lancer une invasion pendant votre propre protection vous la fait perdre (le jeu demande confirmation).</li>
+                <li>Le cessez-le-feu de Search &amp; Destroy et le délai d'un secteur en Battle Royale (secteur de départ ou d'arrivée) interdisent aussi l'invasion, depuis l'envoi comme depuis l'orbite.</li>
+                <li>Si, à l'arrivée de votre flotte, la cible ne peut plus être attaquée (alliance ou pacte conclus entre-temps, planète protégée, cessez-le-feu, secteur en délai, serveur sans PvP), la mission s'arrête : la flotte reste en orbite, sans combat, sans rapport ni notification.</li>
                 <li>Votre flotte ne doit pas être déjà engagée dans un combat programmé.</li>
             </ul>
             <p>Il n'est pas nécessaire d'appartenir à une alliance.</p>
@@ -1625,6 +1632,7 @@ articles:
             <h2 id="principe">Qu'est-ce qu'un raid ?</h2>
             <p>Un raid est une attaque au sol dont le but est de <strong>voler des ressources</strong>. Vous ne prenez pas la planète : vous repartez avec du butin. Conséquence importante : un raid, même réussi, ne prend jamais la planète, donc <strong>aucun héros secondaire n'y est jamais capturé ni exécuté</strong>, que vous soyez attaquant ou défenseur.</p>
             <p>Il faut les mêmes moyens qu'une invasion : des <strong>barges</strong> et des <strong>Légionnaires</strong> à bord, contre la planète d'un autre joueur qui n'est ni dans votre alliance, ni liée à elle par une Alliance défensive, un Pacte de non-agression ou un Accord de paix (voir <em>Invasion de planète</em>). Envoyez la flotte en mission « Piller », ou cliquez sur « Piller » quand elle est déjà en orbite. Une base Cthulhu ne se pille pas.</p>
+            <p>La planète visée ne doit pas être protégée par le statut de débutant, et le pillage est refusé pendant le cessez-le-feu de Search &amp; Destroy ou vers ou depuis un secteur en délai en Battle Royale. Si, à l'arrivée de votre flotte, la cible ne peut plus être attaquée (alliance ou pacte conclus entre-temps, planète protégée…), la mission s'arrête : la flotte reste en orbite, sans combat ni rapport. Piller depuis l'orbite met fin à votre propre protection de débutant, après confirmation.</p>
 
             <h2 id="difference">Raid vs Invasion</h2>
             <table>
@@ -1679,7 +1687,7 @@ articles:
                 <li>De l'<strong>uranium</strong> (très rare).</li>
                 <li>Une <strong>bombe nucléaire</strong>, fabriquée sur la page <strong>Défense</strong> : 500 uranium et 25&nbsp;000 Bitcoins, 6 heures par bombe (accélérées par l'Usine d'armement et l'Industrie lourde). Une planète stocke au plus autant de bombes que le niveau de sa Base nucléaire.</li>
             </ul>
-            <p><strong>Lancer la frappe</strong> — depuis la <strong>carte spatiale</strong>, sélectionnez la planète ennemie, puis « Envoyer un missile nucléaire ». Le jeu prend une bombe sur l'une de vos planètes ; elle arrive en <strong>30 minutes</strong>, quelle que soit la distance, et ne peut pas être annulée. Viser une autre galaxie demande la Technologie hyperespace. Une planète protégée par le statut de débutant ne peut pas être visée, et lancer une frappe pendant votre propre protection vous la fait perdre (le jeu demande confirmation).</p>
+            <p><strong>Lancer la frappe</strong> — depuis la <strong>carte spatiale</strong>, sélectionnez la planète ennemie, puis « Envoyer un missile nucléaire ». Le jeu prend une bombe sur l'une de vos planètes ; elle arrive en <strong>30 minutes</strong>, quelle que soit la distance, et ne peut pas être annulée. Viser une autre galaxie demande la Technologie hyperespace. Une planète protégée par le statut de débutant ne peut pas être visée, et lancer une frappe pendant votre propre protection vous la fait perdre (le jeu demande confirmation). La frappe est refusée pendant le cessez-le-feu de Search &amp; Destroy, et vers ou depuis un secteur en délai en Battle Royale. Lancer la frappe ne coûte aucun Bitcoin (seule la fabrication de la bombe en coûte).</p>
 
             <h2 id="degats">Que fait une bombe qui touche ?</h2>
             <p>La bombe <strong>détruit un niveau de bâtiment</strong>, en priorité les plus stratégiques :</p>
@@ -2014,7 +2022,7 @@ articles:
             <h2 id="alliance">Rapports d'alliance</h2>
             <ul>
                 <li><strong>Diplomatie</strong> — Guerre déclarée (par votre alliance) ou Guerre reçue, alliance défensive conclue ou rompue, pacte de non-agression conclu ou rompu, accord de paix conclu ou expiré.</li>
-                <li><strong>Membres</strong> — Nouveau membre, Membre parti, Membre exclu, Membre Game Over.</li>
+                <li><strong>Membres</strong> — Nouveau membre, Membre parti, Membre exclu, Membre Game Over, Recherches politiques remboursées (vos recherches politiques annulées à votre départ).</li>
             </ul>
 
             <h2 id="divers">Autres rapports</h2>
@@ -2032,12 +2040,14 @@ articles:
                 <li><strong>Files terminées</strong> (Bâtiments, Vaisseaux, Défense, Recherche) — la file est vide : vous pouvez relancer.</li>
                 <li><strong>Héros et prison</strong> — héros capturé, évadé, libéré ou exécuté, alerte prison, position révélée, objet volé ou trouvé, nouveau héros, demandes de rançon.</li>
                 <li><strong>Arène</strong> — défi reçu, résultat de duel, tournoi, récompense hebdomadaire, arène d'alliance.</li>
+                <li><strong>Évènements aléatoires</strong> — gisement, comète, marchand, épidémie, épave, signal de détresse, météorites. Le marchand et l'épidémie se règlent avec les boutons du rapport.</li>
                 <li><strong>Divers</strong> — fin de votre protection débutant, flotte renvoyée, mission lunaire échouée.</li>
             </ul>
 
             <h2 id="compte-valide">Compte à valider</h2>
             <p>⚠️ Pour <strong>envoyer un message ou des Bitcoins</strong> à un autre joueur, et pour créer ou rejoindre une alliance, votre compte doit être <strong>validé</strong> et votre <strong>e-mail confirmé</strong>.</p>
             <p>Un compte d'essai (créé avec « Tester sans email ») se valide depuis l'entrée <strong>Valider compte</strong> du menu : vous y choisissez un pseudo, un mot de passe et votre adresse e-mail. Un e-mail de confirmation part alors : cliquez sur son lien. Vous ne l'avez pas reçu ? Ouvrez <strong>Options</strong> (en bas du menu sur ordinateur, dans le panneau Menu sur téléphone) : la section <strong>Confirmer mon adresse e-mail</strong> permet de le <strong>renvoyer</strong> (trois fois par heure au plus).</p>
+            <p>Le lien ouvre une page, dans le navigateur ou dans l'application, qui ne confirme rien à elle seule : appuyez sur <strong>Confirmer</strong>, connecté à votre compte. Si vous n'êtes pas connecté, la page propose de vous connecter, puis vous ramène sur elle. Si un autre compte est connecté, la page indique que le lien appartient à un autre compte : déconnectez-vous, connectez-vous au bon compte, puis ouvrez de nouveau le lien.</p>
 
     battle_reports:
         title: "Lire un rapport de combat"
@@ -2355,7 +2365,7 @@ articles:
                 <tr><td><strong>Vaisseau radar</strong></td><td>Déployé sur une case vide</td><td>Installe un radar de puissance 1 pendant 2&nbsp;h : pratique pour surveiller un secteur où vous n'avez pas de planète.</td></tr>
             </table>
             <p>Un radar couvre tout le secteur où il se trouve, et seulement celui-là. Les niveaux des deux bâtiments d'une même planète s'additionnent ; dans un secteur, c'est la meilleure planète qui compte (la vôtre, celle d'un membre de votre alliance ou celle d'un allié). Un héros Explorateur posté sur la planète renforce son radar : +1 dès le niveau 5 (trait Éclaireur), +3 au total dès le niveau 15 (trait Cartographe en plus).</p>
-            <p>Le jeu vous prévient par une notification quand une flotte ennemie se dirige vers votre planète, que vous ayez un radar ou non ; le radar sert à <em>voir</em> les flottes et les planètes du secteur.</p>
+            <p>Le radar sert aussi à être <strong>prévenu</strong> : la notification « Flotte ennemie en approche » (et son message privé Discord) ne part que si un radar ami couvre le secteur de la planète visée au départ de la flotte. Sans radar, vous ne voyez pas la flotte arriver sur la carte, et le jeu ne vous en prévient pas non plus. Un brouilleur ennemi n'y change rien : il cache la signature des flottes, pas leur présence.</p>
 
             <h2 id="brouillage">Les brouilleurs disponibles</h2>
             <table>
@@ -2371,7 +2381,7 @@ articles:
 
             <h2 id="strategie">Comment les utiliser</h2>
             <ul>
-                <li><strong>Radar</strong> sur chaque planète : au minimum le Radar au sol, pour voir ce qui bouge dans votre secteur.</li>
+                <li><strong>Radar</strong> sur chaque planète : au minimum le Radar au sol, pour voir ce qui bouge dans votre secteur et être prévenu des flottes ennemies qui visent vos planètes.</li>
                 <li><strong>Brouilleur de radar</strong> sur vos planètes exposées : à niveau égal ou supérieur au radar adverse, elles deviennent illisibles pour lui.</li>
                 <li><strong>Déployez</strong> un vaisseau radar sur une case vide du secteur de votre voisin (action « Déployer radar » de la Carte spatiale, ou mission « Vaisseau radar ») : vous voyez ce secteur pendant 2&nbsp;h.</li>
                 <li>La recherche <strong>Scanner de système</strong> débloque les radars (niveau 1 : Radar au sol ; niveau 3 : Radar d'espace et Vaisseau radar ; niveau 5 : Brouilleur de radar et Vaisseau brouilleur). Elle n'augmente pas leur puissance.</li>
@@ -2472,6 +2482,7 @@ articles:
             <h2 id="delai">Délai après avoir quitté une alliance</h2>
             <p>Après avoir <strong>quitté</strong> une alliance, en avoir été <strong>exclu</strong> ou après sa <strong>dissolution</strong> par son dirigeant, un <strong>délai de 2&nbsp;jours</strong> s'applique : impossible de <strong>créer</strong> ou de <strong>rejoindre</strong> une alliance avant la fin du décompte, affiché sur la page Alliance. Si l'alliance disparaît d'elle-même (Game Over du dirigeant du Marteau des Étoiles, ou du dernier membre), ce délai est de <strong>12&nbsp;heures</strong>. Ce délai empêche les allers-retours abusifs entre alliances.</p>
             <p><strong>Quitter</strong> n'est possible que dans <strong>La Balance des Mondes</strong>, et à quatre conditions : ne pas être le Président, ne pas être le dernier membre, que l'alliance ne soit pas en guerre et qu'aucune de vos flottes ne soit en combat. Une <strong>exclusion</strong> est elle aussi impossible pendant une guerre, ou si une flotte du membre visé est en combat.</p>
+            <p>Le bouton <strong>Quitter l'alliance</strong> se trouve en bas de l'onglet <strong>Membres</strong>, pour les seuls membres de La Balance des Mondes qui ne sont pas Président. Il demande une confirmation avant votre départ ; si le départ est refusé, un message en donne la raison.</p>
             <p>En partant, vous perdez le bonus de production et les améliorations d'alliance, et <strong>vos recherches politiques retombent à zéro</strong>.</p>
 
             <h2 id="regimes">Les 3 régimes politiques</h2>
@@ -2529,7 +2540,7 @@ articles:
             <p>Autres cas où c'est impossible : pendant le délai qui suit un départ ou une exclusion (voir plus haut), tant qu'une de vos flottes est engagée dans un combat, sur un serveur <strong>Battle Royale</strong>, et pour le VIP d'un serveur <strong>Search &amp; Destroy</strong>. Sans e-mail confirmé, vous ne pouvez pas non plus déposer ni retirer à la trésorerie, investir dans les améliorations ou aider les constructions.</p>
 
             <h2 id="discord">Votre alliance sur Discord</h2>
-            <p>Liez votre compte Discord dans <strong>Mes options</strong> et cochez <strong>Afficher mes alliances sur Discord</strong> : le jeu vous donne sur le <a href="https://discord.gg/bpwWyS8" target="_blank" rel="noopener">Discord d'Area Universe</a> le rôle de chacune de vos alliances, et le retire quand vous la quittez ou qu'elle est dissoute. Personne ne peut prendre le rôle d'une alliance dont il n'est pas membre. Décochez la case à tout moment pour retirer vos rôles.</p>
+            <p>Liez votre compte Discord dans <strong>Mes options</strong> et cochez <strong>Afficher mes alliances sur Discord</strong> : le jeu vous donne sur le <a href="https://discord.gg/bpwWyS8" target="_blank" rel="noopener">Discord d'Area Universe</a> le rôle de chacune de vos alliances, et le retire quand vous la quittez ou qu'elle est dissoute. Personne ne peut prendre le rôle d'une alliance dont il n'est pas membre. Décochez la case à tout moment pour retirer vos rôles. Le bouton <strong>Délier</strong> de <strong>Mes options</strong> coupe aussi la liaison avec Discord. Réinitialiser votre mot de passe la coupe également : vous devrez la relier de nouveau.</p>
 
     alliance_grades:
         title: "Grades et permissions"
@@ -2560,7 +2571,7 @@ articles:
             <p>Les permissions d'un grade se choisissent à sa <strong>création</strong> :</p>
             <ul>
                 <li><strong>Recruter</strong> : inviter des joueurs.</li>
-                <li><strong>Exclure</strong> : exclure un membre (impossible en temps de guerre).</li>
+                <li><strong>Exclure</strong> : exclure un membre (impossible en temps de guerre, et pendant les <strong>9 derniers jours</strong> du serveur : les récompenses d'alliance de fin de saison sont en jeu ; un membre peut toujours partir de lui-même).</li>
                 <li><strong>Pacte</strong> : proposer, accepter, refuser ou rompre un pacte de non-agression ou une alliance défensive. Elle est aussi nécessaire pour la guerre et la paix.</li>
                 <li><strong>Guerre</strong> : déclarer la guerre et négocier la paix (il faut aussi la permission Pacte).</li>
                 <li><strong>Modifier</strong> : gérer les grades et leur attribution, le DEFCON, l'image, le cri de ralliement et la description, valider les demandes de retrait de la trésorerie, monter le niveau de l'alliance, la dissoudre. Les retraits demandés par ce grade sont immédiats.</li>
@@ -2782,7 +2793,7 @@ articles:
             <h2 id="principe">Comment ça marche</h2>
             <p>Les recherches d'alliance, appelées <strong>recherches politiques</strong>, se lancent dans la page <strong>Recherches</strong>, catégorie <strong>Politiques</strong>. Chaque régime a <strong>7 recherches</strong> de <strong>5 niveaux</strong>. Elles se débloquent une à une avec le <strong>niveau de l'alliance</strong> : la première dès le niveau 0, la deuxième au niveau 1… jusqu'à la septième au niveau 6 (voir <a href="/wiki/alliance_basics#niveau">Niveau d'alliance</a>). Sans alliance, la catégorie affiche « Requis : Rejoindre une alliance ».</p>
             <p>Ce sont des recherches <strong>personnelles</strong> : chaque membre les lance pour lui-même, dans sa propre file de recherches, avec <strong>ses propres Bitcoins</strong>, et le bonus ne s'applique <strong>qu'à lui</strong>. Le coût d'un niveau vaut le coût de base × le niveau visé, réduit par l'amélioration d'alliance « Coût de recherche ». La durée dépend de vos scientifiques, comme pour toute recherche.</p>
-            <p><strong>Attention</strong> : si vous quittez l'alliance, en êtes exclu ou si elle est dissoute, tous vos niveaux de recherches politiques retombent à zéro. Une recherche politique qui se termine alors que vous n'avez plus d'alliance n'apporte rien.</p>
+            <p><strong>Attention</strong> : si vous quittez l'alliance, en êtes exclu ou si elle est dissoute, tous vos niveaux de recherches politiques retombent à zéro. Vos recherches politiques en cours ou en file d'attente sont alors annulées et remboursées, comme avec le bouton d'annulation (réduction « Coût de recherche » de l'alliance comprise). Le bonus de vitesse de recherche de « Mobilisation scientifique » disparaît lui aussi. Un rapport de la catégorie <strong>Alliance</strong> récapitule les Bitcoins et points de guerre rendus.</p>
             <p>À ne pas confondre avec les <a href="/wiki/alliance_improvements">améliorations d'alliance</a>, collectives et financées par les investissements des membres. Les deux se cumulent.</p>
 
             <h2 id="liste">Les recherches de chaque régime</h2>
@@ -2795,7 +2806,7 @@ articles:
                 </thead>
                 <tbody>
                     <tr><td><strong>Loi Macron</strong> (niv. 0)</td><td>+7,1&nbsp;% de production de niobium, d'eau et de rations par niveau, en plus du +20&nbsp;% d'alliance (×1,56 au total au niveau 5, contre ×1,2 sans la recherche)</td><td>25&nbsp;000</td></tr>
-                    <tr><td><strong>Mobilisation scientifique</strong> (niv. 1)</td><td>+0,1 de vitesse de recherche par niveau (+0,5 au niveau 5), jusqu'à la prochaine arrivée de scientifiques, qui arrondit la vitesse à l'entier le plus proche (voir <em>Travailleurs et scientifiques</em>)</td><td>50&nbsp;000</td></tr>
+                    <tr><td><strong>Mobilisation scientifique</strong> (niv. 1)</td><td>+0,1 de vitesse de recherche par niveau (+0,5 au niveau 5), qui s'ajoute aux paliers des scientifiques (voir <em>Travailleurs et scientifiques</em>)</td><td>50&nbsp;000</td></tr>
                     <tr><td><strong>Engouement scientifique</strong> (niv. 2)</td><td>Entretien des scientifiques réduit : −17&nbsp;% au niveau 1, −50&nbsp;% au niveau 5</td><td>100&nbsp;000</td></tr>
                     <tr><td><strong>Cargos améliorés</strong> (niv. 3)</td><td>+20&nbsp;% de capacité des cargos par niveau (+100&nbsp;%)</td><td>150&nbsp;000</td></tr>
                     <tr><td><strong>Blindage vaisseaux</strong> (niv. 4)</td><td>+10&nbsp;% d'armure des vaisseaux par niveau (+50&nbsp;%)</td><td>200&nbsp;000</td></tr>
@@ -3078,7 +3089,7 @@ articles:
 
             <h2 id="utilite">À quoi ils servent</h2>
             <ul>
-                <li><strong>Boutique de la page Objectifs</strong> — échangez vos PDG contre des Bitcoins (1 PDG = 1 Bitcoin), des Légionnaires (1 PDG = 2 Légionnaires) ou des travailleurs (1 PDG = 10 travailleurs), livrés sur la planète de votre choix dans la limite de sa capacité.</li>
+                <li><strong>Boutique de la page Objectifs</strong> (ligne « Vos objectifs » de la Vue d'ensemble) — échangez vos PDG contre des Bitcoins (1 PDG = 1 Bitcoin), des Légionnaires (1 PDG = 2 Légionnaires) ou des travailleurs (1 PDG = 10 travailleurs), livrés sur la planète de votre choix dans la limite de sa capacité.</li>
                 <li><strong>Vaisseaux d'élite</strong> — certains vaisseaux se paient en PDG (et en travailleurs) : Chasseur à plasma (1 PDG), Corvette de combat (3), Vaisseau de bataille (8), Caravelle (25), Vaisseau mère (25&nbsp;000), par unité.</li>
                 <li><strong>Bâtiments</strong> — la Ville flottante et la Station orbitale coûtent 2&nbsp;000 PDG par niveau visé (2&nbsp;000 pour le niveau 1, 4&nbsp;000 pour le niveau 2…).</li>
                 <li><strong>Recherche Expansion territoriale</strong> — 75&nbsp;000 PDG pour le niveau 1, 150&nbsp;000 pour le niveau 2.</li>
@@ -3108,7 +3119,7 @@ articles:
         related: "daily_report,war_points,ranking"
         body: |
             <h2 id="principe">Principe</h2>
-            <p>Chaque jour, au rapport journalier de <strong>18h59 (heure de Paris)</strong>, le jeu vous attribue <strong>3 quêtes journalières</strong>, appelées « Objectifs » dans le menu. Ce sont de petites tâches que vous pouvez accomplir pendant votre session de jeu normale.</p>
+            <p>Chaque jour, au rapport journalier de <strong>18h59 (heure de Paris)</strong>, le jeu vous attribue <strong>3 quêtes journalières</strong>, appelées « Objectifs » dans le jeu. Ce sont de petites tâches que vous pouvez accomplir pendant votre session de jeu normale.</p>
             <p>Vous avez jusqu'au rapport suivant pour les accomplir : celles qui restent sont alors supprimées et remplacées par 3 nouvelles.</p>
             <p>À votre arrivée sur un serveur, vos premières quêtes sont toujours les mêmes : écrire un message dans le salon, sonder la planète d'un joueur et rejoindre ou créer une alliance (sauf en Battle Royale).</p>
             <p>Le jeu ne vous donne que des quêtes réalisables dans la journée : pas de construction sans la recherche ou la place nécessaires, pas d'attaque tant que vous êtes sous protection débutant, pas de raid ni d'invasion sans barge, pas de « Coloniser une planète » si vous possédez déjà 20 planètes colonisées, etc.</p>
@@ -3155,26 +3166,36 @@ articles:
             <p>Exemple : si la moyenne du serveur est de 30&nbsp;000 points, « Envoyer un message privé » rapporte 1&nbsp;500 PDG au lieu de 250, tandis qu'« Envahir la planète d'un joueur » reste à 4&nbsp;000. Si ce jour-là vos trois objectifs vous rapportent 15&nbsp;000, 15&nbsp;000 et 12&nbsp;000 PDG et que vous les accomplissez tous, le rapport suivant vous verse un bonus de 14&nbsp;000 PDG.</p>
 
             <h2 id="consulter">Où les voir</h2>
-            <p>Vos quêtes du jour sont sur la page <strong>Objectifs</strong> (menu, icône de cible) ; un badge indique combien il vous en reste (par exemple 2/3). Chaque quête y est listée avec sa récompense en PDG et sa rareté (de 1 à 5 étoiles).</p>
+            <p>Vos quêtes du jour sont sur la page <strong>Objectifs</strong> : ouvrez la <strong>Vue d'ensemble</strong> et cliquez sur la ligne <strong>Vos objectifs 2/3</strong> de votre carte de commandant, sous « Colonies ». Elle indique combien il vous en reste et devient <strong>Vendeur</strong> quand tout est fait. L'entrée Vue d'ensemble du menu affiche aussi ce nombre. Chaque quête y est listée avec sa récompense en PDG et sa rareté (de 1 à 5 étoiles).</p>
             <p>Elles se valident automatiquement : dès que vous faites l'action, la quête disparaît de la liste et un message « Objectif accompli » affiche votre gain. Cette même page vous permet de dépenser vos PDG (Bitcoins, Légionnaires, travailleurs).</p>
 
     ranking:
         title: "Les classements"
         category: "progression"
         order: 4
-        tags: "classement,rang,position,top,leaderboard"
+        tags: "classement,rang,position,top,leaderboard,medaille,medailles,saison"
         summary: "Plusieurs classements pour mesurer votre progression (et celle de vos rivaux)."
         related: "war_points,leveling,arena,achievements,cthulhu_prophecies"
         body: |
             <h2 id="types">Les classements disponibles</h2>
             <table>
                 <tr><th>Classement</th><th>Basé sur</th><th>Récompense</th></tr>
-                <tr><td><strong>Classement Commandants</strong></td><td>Vos <strong>points</strong> : travailleurs, vaisseaux, troupes, tourelles et bâtiments (voir <em>Niveaux et expérience</em>). Les colonnes Position, Pseudo, Planètes, Points et <strong>Pdg</strong> (Points de Guerre) se trient d'un clic.</td><td>Aucune récompense directe. À la fermeture du serveur, finir dans le top 10 débloque le succès <em>Élite</em>, et le vainqueur obtient <em>Empereur</em>.</td></tr>
-                <tr><td><strong>Classement Alliances</strong></td><td>Somme des points des membres (les 100 premières alliances du serveur).</td><td>Aucune récompense directe.</td></tr>
+                <tr><td><strong>Classement Commandants</strong></td><td>Vos <strong>points</strong> : travailleurs, vaisseaux, troupes, tourelles et bâtiments (voir <em>Niveaux et expérience</em>). Les colonnes Position, Pseudo, Planètes, Points et <strong>Pdg</strong> (Points de Guerre) se trient d'un clic.</td><td>À la fermeture du serveur, les 3 premiers joueurs reçoivent une médaille d'or, d'argent ou de bronze (voir plus bas). Finir dans le top 10 débloque le succès <em>Élite</em>, et le vainqueur obtient <em>Empereur</em>.</td></tr>
+                <tr><td><strong>Classement Alliances</strong></td><td>Somme des points des membres qui ont au moins une planète, chacun compté une fois (les 100 premières alliances du serveur).</td><td>À la fermeture du serveur, les membres des 3 premières alliances reçoivent une médaille d'or, d'argent ou de bronze (voir plus bas).</td></tr>
                 <tr><td><strong>Classement des duels</strong> (arène)</td><td>Taux de victoire de votre héros principal en duels (victoires ÷ duels livrés), à partir de 5 duels.</td><td>Chaque lundi, les 3 héros qui ont gagné le plus de duels pendant la semaine écoulée (5 duels minimum dans la semaine) reçoivent 300 / 200 / 100 PDG et 3&nbsp;000 / 2&nbsp;000 / 1&nbsp;000 uranium.</td></tr>
                 <tr><td><strong>Classement des alliances pendant un blocus Cthulhu</strong></td><td>Ce que chaque alliance fait contre la ruche pendant le blocus.</td><td>Bonus ou malus de production pendant 72&nbsp;heures (voir <em>Les prophéties de Cthulhu</em>).</td></tr>
             </table>
             <p>Les points et les positions du Classement Commandants sont recalculés une fois par jour, au rapport journalier (18h59, heure de Paris) ; à côté de chaque joueur, une flèche et un chiffre montrent l'évolution depuis le rapport précédent. Les Points de Guerre, eux, sont à jour en permanence.</p>
+
+            <h2 id="medailles">Médailles de fin de saison</h2>
+            <p>Une saison, c'est la vie d'un serveur. À sa fermeture, quel que soit le mode :</p>
+            <ul>
+                <li><strong>Joueurs</strong> — les 3 premiers du Classement Commandants reçoivent une médaille d'or, d'argent ou de bronze. Le classement se fait entre joueurs : les commandants IA n'y comptent pas.</li>
+                <li><strong>Alliances</strong> — les membres des 3 premières alliances reçoivent la médaille de leur alliance s'ils en font partie depuis au moins <strong>7 jours</strong> à la fermeture. Une alliance sans aucun joueur n'est pas classée ; une alliance qui compte des commandants IA garde tous ses points, mais seuls ses joueurs sont médaillés. Pendant les <strong>9 derniers jours</strong> du serveur, plus aucun membre ne peut être exclu d'une alliance : personne ne perd sa médaille à la dernière minute.</li>
+                <li><strong>Vainqueur</strong> — le vainqueur du mode reçoit le trophée 🏆 <em>Vainqueur</em>. Quand le mode désigne une alliance victorieuse, ses membres présents depuis au moins 7 jours le reçoivent aussi, avec le succès <em>Empereur</em>.</li>
+            </ul>
+            <p>Vos médailles restent sur votre profil, d'un serveur à l'autre, et s'affichent sur le bilan de fin du serveur. Si votre compte Discord est lié et que vous n'avez pas désactivé l'option Discord de vos préférences de notification, vous les recevez aussi en message privé ; l'annonce de fermeture sur Discord cite les alliances médaillées.</p>
+            <p>La meilleure médaille que vous ayez jamais obtenue s'affiche aussi à côté de votre pseudo : dans le Classement Commandants, les salons, les messages privés, la liste des membres de votre alliance et sur votre profil de commandant. L'or passe avant l'argent, puis le bronze ; à métal égal, la médaille des joueurs (ronde, avec une étoile) passe avant celle des alliances (un écusson à lauriers). Survolez-la ou touchez-la pour lire le rang et le serveur.</p>
 
             <h2 id="consulter">Où les voir</h2>
             <p>Ouvrez la page <strong>Vue d'ensemble</strong> : sur la carte de votre commandant, le lien <strong>« Rang : N »</strong> ouvre le Classement Commandants, et le nom de votre alliance ouvre le Classement Alliances. Votre rang est donc toujours visible sur cette carte.</p>
@@ -3212,7 +3233,7 @@ articles:
             <p>Chaque spécialité confère un bonus passif, relève le plafond d'une ou deux compétences et débloque 3 traits aux niveaux 5, 10 et 15 :</p>
             <ul>
                 <li><strong>Militaire</strong> : +5&nbsp;% de puissance de feu pour la flotte qu'il accompagne ; sur une planète, +5&nbsp;% au tir des tourelles et à la défense au sol ; au sol entre joueurs, +5&nbsp;% à la puissance de son camp (en attaque comme en défense) ; +5&nbsp;% en duel d'arène. Plafond d'Attaque et de Défense porté à 50&nbsp;%. Traits : <strong>Intimidation</strong> (niv. 5, l'adversaire subit −5&nbsp;% de puissance offensive, y compris contre le Cthulhu, et −5&nbsp;% de score en duel), <strong>Tacticien</strong> (niv. 10, +10&nbsp;% de puissance au premier round de vos combats, et +10&nbsp;% en duel), <strong>Seigneur de guerre</strong> (niv. 15, −5&nbsp;% de pertes de vos troupes au sol en combat entre joueurs, et +5&nbsp;% de puissance en duel).</li>
-                <li><strong>Économie</strong> : double les bonus d'Intelligence (production, items de production compris) et du camp d'esclaves de la planète où il est affecté. Plafond d'Intelligence porté à 50&nbsp;%. Traits : <strong>Efficient</strong> (niv. 5 : affiché sur la fiche du héros comme −10&nbsp;% de construction, ce trait n'a pas d'effet sur les constructions), <strong>Négociant</strong> (niv. 10, +15&nbsp;% sur les ventes au marchand faites par sa flotte ou depuis sa planète), <strong>Magnat</strong> (niv. 15, +20&nbsp;% de production sur sa planète).</li>
+                <li><strong>Économie</strong> : double les bonus d'Intelligence (production, items de production compris) et du camp d'esclaves de la planète où il est affecté. Plafond d'Intelligence porté à 50&nbsp;%. Traits : <strong>Efficient</strong> (niv. 5, −10&nbsp;% sur le coût en ressources des bâtiments lancés sur la planète où il est affecté), <strong>Négociant</strong> (niv. 10, +15&nbsp;% sur les ventes au marchand faites par sa flotte ou depuis sa planète), <strong>Magnat</strong> (niv. 15, +20&nbsp;% de production sur sa planète).</li>
                 <li><strong>Explorateur</strong> : +5&nbsp;% de précision pour la flotte qu'il accompagne, et double son bonus de Vitesse (items compris) pour le temps de vol. Plafond de Vitesse porté à 50&nbsp;%. Traits : <strong>Éclaireur</strong> (niv. 5, +1 force radar sur la planète où il est affecté), <strong>Navigateur</strong> (niv. 10, −15&nbsp;% de temps de vol en plus pour sa flotte), <strong>Cartographe</strong> (niv. 15, +2 force radar de plus, soit +3 au total avec Éclaireur).</li>
             </ul>
 
@@ -3226,7 +3247,7 @@ articles:
                 <li><strong>Duel en arène</strong> (et chaque combat de tournoi) : seul le vainqueur gagne de l'XP, de 30 XP pour une victoire écrasante à 90 XP pour un duel très serré. Le perdant n'en gagne pas.</li>
                 <li><strong>Passif</strong> : un héros affecté à une planète (pas sur une flotte) gagne 5 XP par heure d'absence, crédités à votre retour (40 XP après 8 heures d'absence). Les connexions rapprochées de moins de 12 minutes n'en rapportent pas.</li>
             </ul>
-            <p>Toute l'XP gagnée est augmentée par le bonus d'XP de votre alliance et, si le héros est affecté à une planète dotée d'un Camp d'esclaves, de +5&nbsp;% par prisonnier qui y est détenu (+25&nbsp;% au maximum). Un héros capturé ne gagne pas d'XP.</p>
+            <p>Toute l'XP gagnée est augmentée par le bonus d'XP de votre alliance et, si le héros est affecté à une planète dotée d'un Camp d'esclaves, de +5&nbsp;% par prisonnier qui y est détenu (+25&nbsp;% au maximum). Le bonus Gain d'XP des items que porte le héros s'y ajoute. Un héros capturé ne gagne pas d'XP.</p>
             <p>Pour passer du niveau N au niveau N+1, il faut N × 500 XP : 500 XP pour atteindre le niveau 2, 5&nbsp;000 XP pour passer du niveau 10 au niveau 11, et 22&nbsp;500 XP au total pour atteindre le niveau 10. Chaque niveau gagné donne <strong>2 points de compétence</strong>, à répartir depuis la page Héros. Chaque point vaut +1&nbsp;% dans la compétence choisie, jusqu'à 30&nbsp;% par compétence (50&nbsp;% pour la ou les compétences de votre spécialité). Les bonus d'items s'ajoutent au-delà de ces plafonds.</p>
 
             <h2 id="assignation">Assignation</h2>
@@ -3344,7 +3365,7 @@ articles:
             <p>Le niveau du héros ne change pas les bonus d'un item : ils s'ajoutent tels quels, que le héros soit niveau 1 ou 20. Seule la spécialité compte : un héros Économie double les bonus de Production et un Explorateur double les bonus de Vitesse flotte. En duel, comme le score est proportionnel au niveau, un même item rapporte plus de points à un héros de haut niveau, pour la même part de son score.</p>
 
             <h2 id="bonus">Types de bonus</h2>
-            <p>16 types de bonus existent. Voici où chacun agit (les noms sont ceux affichés sur les cartes) :</p>
+            <p>17 types de bonus existent. Voici où chacun agit (les noms sont ceux affichés sur les cartes) :</p>
             <table>
                 <thead>
                     <tr><th>Bonus</th><th>Effet</th></tr>
@@ -3355,10 +3376,18 @@ articles:
                     <tr><td>Production</td><td>Production de niobium, d'eau et de nourriture de la planète où le héros est affecté.</td></tr>
                     <tr><td>Force Légionnaires</td><td>Défense au sol de la planète où le héros est affecté, contre les débarquements Cthulhu uniquement.</td></tr>
                     <tr><td>Puissance duel</td><td>Score en duel d'arène.</td></tr>
-                    <tr><td>Force Mechas, Vitesse construction, Production workers, Production vaisseaux, Portée radar, Vitesse recyclage, Dégâts Cthulhu, Gain d'XP</td><td>Ces bonus ne s'appliquent qu'en duel d'arène.</td></tr>
+                    <tr><td>Force Mechas</td><td>Puissance des Mechas de la planète où le héros est affecté, contre les débarquements Cthulhu uniquement (comme la Force Légionnaires).</td></tr>
+                    <tr><td>Vitesse construction</td><td>Durée des bâtiments lancés sur la planète où le héros est affecté : elle est divisée par 1 + le bonus (+25&nbsp;% donne −20&nbsp;% de temps).</td></tr>
+                    <tr><td>Production vaisseaux</td><td>Durée de fabrication des vaisseaux lancés sur cette planète, divisée de la même façon.</td></tr>
+                    <tr><td>Production défenses</td><td>Durée de fabrication des défenses et des troupes (Légionnaires, Mechas, scientifiques) lancées sur cette planète, divisée de la même façon.</td></tr>
+                    <tr><td>Production workers</td><td>Production de travailleurs de la planète où le héros est affecté.</td></tr>
+                    <tr><td>Portée radar</td><td>Force radar de la planète où le héros est affecté : +1 par tranche de 10&nbsp;% entamée, pour chaque item (10&nbsp;% = +1, 11&nbsp;% = +2, 25&nbsp;% = +3). La carte de l'item affiche « +N radar ».</td></tr>
+                    <tr><td>Vitesse recyclage</td><td>Quantité de débris ramassée à chaque cycle de 5 minutes par la flotte que le héros accompagne.</td></tr>
+                    <tr><td>Dégâts Cthulhu</td><td>Puissance de feu de la flotte que le héros accompagne, contre les Cthulhu uniquement.</td></tr>
+                    <tr><td>Gain d'XP</td><td>XP gagnée par le héros qui porte l'item.</td></tr>
                 </tbody>
             </table>
-            <p>En duel d'arène, les 16 types comptent tous, avec un poids qui dépend du type (voir l'article <em>Arène PvP</em>). Un bonus de flotte porté par un héros affecté à une planète n'agit qu'en duel.</p>
+            <p>En duel d'arène, les 17 types comptent tous, avec un poids qui dépend du type (voir l'article <em>Arène PvP</em>). Un bonus de flotte porté par un héros affecté à une planète n'agit qu'en duel. Les bonus de durée sont figés au lancement : déplacer le héros ensuite ne change rien à une production ou à un chantier déjà lancé. Le bonus Production défenses n'existe que sur les items obtenus depuis son ajout.</p>
 
             <h2 id="obtention">Obtention</h2>
             <p>Voici toutes les façons d'obtenir des items :</p>
@@ -3537,7 +3566,7 @@ articles:
             <ul>
                 <li><strong>Offense</strong> : Puissance duel (×1,5) ; Force Légionnaires et Attaque flotte (×1) ; Force Mechas, Précision flotte et Dégâts Cthulhu (×0,5).</li>
                 <li><strong>Défense</strong> : Défense flotte et Bouclier flotte (×1).</li>
-                <li><strong>Ruse</strong> : Production (×1) ; Production workers, Production vaisseaux, Vitesse construction, Vitesse recyclage et Portée radar (×0,5) ; Gain d'XP (×0,25).</li>
+                <li><strong>Ruse</strong> : Production (×1) ; Production workers, Production vaisseaux, Production défenses, Vitesse construction, Vitesse recyclage et Portée radar (×0,5) ; Gain d'XP (×0,25).</li>
                 <li><strong>Élan</strong> : Vitesse flotte (×1).</li>
             </ul>
 
@@ -3674,7 +3703,7 @@ articles:
             <ul>
                 <li>Si c'est un joueur qui envahit votre dernière planète, il <strong>empoche tous vos Bitcoins et tous vos Points de Guerre</strong>.</li>
                 <li>Vos <strong>flottes</strong> sont supprimées (si ce sont les Cthulhu qui prennent votre dernière planète, elles passent sous leur contrôle).</li>
-                <li>Votre commandant est <strong>remis à zéro</strong> : 125&nbsp;000 Bitcoins, recherches et recherches politiques remises à zéro, terraformation divisée par 2, classement réinitialisé, héros et rapports supprimés.</li>
+                <li>Votre commandant est <strong>remis à zéro</strong> : 125&nbsp;000 Bitcoins, recherches et recherches politiques remises à zéro (file d'attente vidée, sans remboursement), terraformation divisée par 2, classement réinitialisé, héros et rapports supprimés.</li>
                 <li>Vous quittez votre alliance (elle est dissoute si vous en étiez le seul membre, ou le Dirigeant d'une alliance du Marteau des Étoiles).</li>
                 <li>Votre carrière sur ce serveur est <strong>enregistrée</strong> dans votre profil de compte.</li>
             </ul>
@@ -3708,8 +3737,8 @@ articles:
                 </thead>
                 <tbody>
                     <tr><td>Cthulhu</td><td>300 jours</td><td>Aucune</td><td>Oui</td><td>Oui</td><td>Normales</td></tr>
-                    <tr><td>Search &amp; Destroy</td><td>30 jours au plus</td><td>Le VIP qui survit 72&nbsp;h</td><td>Non</td><td>Oui (sauf pour le VIP)</td><td>Max dès le départ</td></tr>
-                    <tr><td>Domination</td><td>60 jours</td><td>Meilleur score individuel à la fin</td><td>Non</td><td>Oui</td><td>Max dès le départ</td></tr>
+                    <tr><td>Search &amp; Destroy</td><td>30 jours au plus</td><td>Le VIP qui survit 72&nbsp;h (ou le plus de manches gagnées)</td><td>Non</td><td>Oui (sauf pour le VIP)</td><td>Max dès le départ</td></tr>
+                    <tr><td>Domination</td><td>60 jours</td><td>Meilleur score à la fin (joueur et alliance)</td><td>Non</td><td>Oui</td><td>Max dès le départ</td></tr>
                     <tr><td>Battle Royale</td><td>40 jours au plus</td><td>Dernier survivant</td><td>Non</td><td>Non</td><td>Max dès le départ</td></tr>
                     <tr><td>Paid Server</td><td>60 jours</td><td>Meilleur score pondéré (points + 2 × PDG)</td><td>Non</td><td>Oui</td><td>Normales</td></tr>
                     <tr><td>Long Run</td><td>900 jours</td><td>Aucune (marathon)</td><td>Pendant les événements « Attaque Cthulhu »</td><td>Oui</td><td>Normales</td></tr>
@@ -3725,31 +3754,36 @@ articles:
             <p>Pas de condition de victoire ni de vainqueur : à la fin des 300 jours, le serveur ferme et votre résultat (classement, points…) reste sur votre profil de carrière. Le succès <strong>Élite</strong> récompense une place dans le top 10 d'un serveur.</p>
 
             <h2 id="search-and-destroy">Search &amp; Destroy (chasse au VIP)</h2>
-            <p>Les <strong>48 premières heures</strong> du serveur servent de mise en place : aucun VIP n'est encore désigné. Comme en mode Cthulhu, le serveur porte alors le badge « Verrouillé » et refuse les nouveaux commandants.</p>
-            <p>Ensuite, un <strong>VIP</strong> est tiré au sort parmi les joueurs encore en jeu, et le salon public annonce « Nouveau VIP désigné : … ». Son objectif : <strong>survivre 72 heures</strong>. S'il y parvient, il gagne et la partie s'arrête aussitôt.</p>
+            <p>Les <strong>48 premières heures</strong> sont un <strong>cessez-le-feu</strong> : les inscriptions sont ouvertes, chacun s'installe, et aucune mission offensive (pillage, invasion, frappe nucléaire) ne peut viser un autre joueur. Le pillage et l'invasion depuis l'orbite, comme l'activation du mode attaque, sont également refusés pendant ce cessez-le-feu. Une flotte déjà en mode attaque (ou d'une alliance en guerre) ne déclenche pas non plus de combat sur la planète d'un autre joueur ; au-dessus de vos propres planètes, vos flottes en mode attaque les défendent normalement.</p>
+            <p>Ensuite, un <strong>VIP</strong> est tiré au sort et le salon public l'annonce. Le tirage ne retient que les joueurs réellement ciblables : encore en jeu, avec au moins une planète, pas en pilote automatique, et vus dans les 48 dernières heures quand c'est possible. Il faut au moins <strong>2 joueurs ciblables</strong> (réglable par l'admin) : en dessous, le tirage attend.</p>
+            <p>L'objectif du VIP : <strong>survivre 72 heures</strong> (durée réglable par l'admin).</p>
             <ul>
-                <li>S'il est éliminé (game over) par un joueur, <strong>le tueur devient le nouveau VIP</strong> (« Le VIP a été éliminé par … ») et le compte à rebours de 72 heures repart de zéro.</li>
-                <li>S'il est éliminé autrement (par un commandant IA, par exemple), un nouveau VIP est tiré au sort.</li>
+                <li>S'il est éliminé (game over) par un joueur, <strong>le tueur devient le nouveau VIP</strong> et le compte à rebours repart de zéro.</li>
+                <li>S'il est éliminé autrement, un nouveau VIP est tiré au sort.</li>
             </ul>
+            <p><strong>Deux formats</strong>, choisis à la création du serveur. En partie <strong>classique</strong>, le premier VIP qui survit gagne et la partie s'arrête aussitôt. En partie <strong>par manches</strong>, chaque survie rapporte un point au VIP, un autre VIP est tiré, et le serveur dure ses 30 jours : le joueur qui a gagné le plus de manches l'emporte (à égalité, celui qui a le plus de points de guerre).</p>
             <p>Le VIP est <strong>seul contre tous</strong> : il est automatiquement sorti de son alliance au moment de sa nomination. S'il en était le chef, le membre le plus gradé prend sa place ; s'il en était le seul membre, l'alliance est dissoute. Tant qu'il porte le statut, il ne peut ni créer ni rejoindre d'alliance, et il en reste interdit pendant <strong>3 jours</strong> après l'avoir perdu.</p>
-            <p>La <strong>protection des débutants</strong> s'applique aussi au VIP : tant qu'elle dure (moins de 7 jours depuis son inscription, moins de 4 planètes, aucune mission offensive lancée), aucun joueur ne peut envoyer de flotte sur ses planètes.</p>
+            <p>Le VIP <strong>perd sa protection des débutants</strong> dès sa nomination, et ses planètes sont <strong>publiques</strong> : leurs coordonnées s'affichent dans la vue d'ensemble de tous les joueurs, et elles portent un viseur sur la carte.</p>
+            <p><strong>Contrepartie</strong> : tant qu'il règne, le VIP touche une <strong>solde de 10&nbsp;000 Bitcoins par heure</strong>. Et sa tête est mise à prix : le joueur qui l'élimine reçoit une <strong>prime</strong> de 100&nbsp;000 Bitcoins, plus 5&nbsp;000 par heure que le VIP avait déjà tenue (un rapport le lui confirme).</p>
 
             <h2 id="domination">Domination (planètes stratégiques)</h2>
-            <p>Au démarrage, <strong>5 planètes stratégiques</strong> sont tirées au sort parmi toutes les planètes du serveur, planètes de joueurs comme planètes inhabitées.</p>
+            <p>Dès que la galaxie est prête, <strong>5 planètes stratégiques</strong> (nombre réglable par l'admin) sont tirées au sort parmi les planètes que l'on peut prendre : ni soleil, ni case vide, ni marchand, ni champ de débris, ni planète de départ.</p>
             <ul>
-                <li>Une fois par jour, au changement de date (minuit, heure de Paris), chaque planète stratégique rapporte <strong>+5 points</strong> au joueur qui la possède à cet instant. En tenir deux rapporte donc +10 par jour.</li>
+                <li>Chaque planète stratégique rapporte <strong>1 point par heure</strong> au joueur qui la possède, relevé à chaque changement d'heure. En tenir deux pendant une journée rapporte donc 48 points.</li>
                 <li>Les commandants IA ne marquent pas de points.</li>
-                <li>Tous les <strong>5 jours</strong>, un nouveau tirage remplace les planètes stratégiques. Le salon public annonce « Les planètes stratégiques viennent de changer. » au moment où il a lieu, sans préavis.</li>
+                <li>Tous les <strong>5 jours</strong>, les planètes stratégiques changent. Les suivantes sont tirées et annoncées <strong>24 heures avant</strong>, dans le salon public et dans la vue d'ensemble.</li>
+                <li>Si l'une de <strong>vos</strong> planètes devient stratégique, ou cesse de l'être, vous recevez un <strong>rapport personnel</strong>. Une planète stratégique inhabitée revient au premier qui la colonise : la course est ouverte dès l'annonce.</li>
+                <li>Une planète stratégique porte une <strong>couronne</strong> sur la carte, visible sans radar. La vue d'ensemble liste leurs coordonnées, leur propriétaire, le temps avant la rotation, votre score et le classement.</li>
             </ul>
-            <p>À la fin du serveur (60 jours), le joueur qui a le plus de points gagne. Le classement est <strong>individuel</strong> : il n'y a ni score ni victoire d'alliance en Domination.</p>
+            <p>À la fin du serveur (60 jours), le joueur qui a le plus de points gagne ; à égalité, le mieux classé au général. L'<strong>alliance</strong> dont les membres totalisent le plus de points est déclarée alliance victorieuse.</p>
 
             <h2 id="battle-royale">Battle Royale (dernier survivant)</h2>
-            <p>Mode solo : <strong>pas d'alliance autorisée</strong>. Une seule galaxie. Les inscriptions ferment <strong>7 jours</strong> après l'ouverture : le serveur porte alors le badge « Verrouillé », et seuls les joueurs déjà inscrits peuvent y revenir.</p>
-            <p>La carte est une grille spatiale de 10 × 10, soit 100 systèmes, qui <strong>rétrécit par anneaux concentriques</strong> : à chaque tour, <strong>tout l'anneau extérieur disparaît d'un seul coup</strong> (pas système par système). Les systèmes détruits restent affichés comme des <strong>trous</strong> : la carte ne se réorganise pas, ce qui rend la zone sûre lisible d'un coup d'œil.</p>
-            <p><strong>5 tours, un par semaine :</strong></p>
+            <p>Mode solo : <strong>pas d'alliance autorisée</strong> et <strong>aucune protection des débutants</strong>. Une seule galaxie. Les inscriptions ferment <strong>7 jours</strong> après l'ouverture (réglable par l'admin) : le serveur porte alors le badge « Verrouillé », et seuls les joueurs déjà inscrits peuvent y revenir. Les planètes de départ sont réparties sur toute la grille et attribuées au hasard.</p>
+            <p>La carte est une grille spatiale de 10 × 10, soit 100 systèmes, qui <strong>rétrécit par anneaux concentriques</strong> : à chaque tour, <strong>tout l'anneau extérieur disparaît d'un seul coup</strong>. Les systèmes détruits restent affichés comme des <strong>trous</strong>.</p>
+            <p><strong>5 tours, un par semaine par défaut</strong> (l'admin règle le jour du premier anneau et l'écart entre deux anneaux) :</p>
             <table>
                 <thead>
-                    <tr><th>Jour</th><th>Systèmes détruits</th><th>Systèmes restants</th></tr>
+                    <tr><th>Tour</th><th>Systèmes détruits</th><th>Systèmes restants</th></tr>
                 </thead>
                 <tbody>
                     <tr><td>J+7</td><td>36 (le bord de la grille)</td><td>64</td></tr>
@@ -3759,17 +3793,19 @@ articles:
                     <tr><td>J+35</td><td>3 des 4 derniers</td><td><strong>1 seul</strong>, tiré au sort</td></tr>
                 </tbody>
             </table>
-            <p>Les 5 derniers jours se jouent dans ce dernier système.</p>
+            <p>Le serveur se termine 5 jours après le dernier anneau.</p>
             <ul>
-                <li><strong>12&nbsp;h avant</strong> sa destruction, un anneau passe en <strong>orange</strong> (avertissement).</li>
-                <li><strong>1&nbsp;h avant</strong>, il passe en <strong>rouge clignotant</strong> : plus aucune flotte ne peut partir vers ses systèmes ni en partir.</li>
-                <li>Un système détruit supprime définitivement ses planètes et ses flottes. Si votre <strong>héros principal</strong> s'y trouvait (sur une planète ou dans une flotte), vous êtes éliminé ; un héros secondaire retourne simplement en réserve. Vous êtes aussi éliminé si vous n'avez plus aucune planète.</li>
+                <li><strong>12&nbsp;h avant</strong> sa destruction, un anneau passe en <strong>orange</strong> et le salon public l'annonce.</li>
+                <li><strong>1&nbsp;h avant</strong>, il passe en <strong>rouge clignotant</strong> : plus aucune flotte ne peut partir vers ses systèmes ni en partir. Les frappes nucléaires, les pillages et invasions depuis l'orbite et l'activation du mode attaque y sont refusés de la même façon. L'arrivée d'une flotte partie plus tôt n'y engage plus de bataille entre flottes.</li>
+                <li>Un système détruit supprime définitivement ses planètes et ses flottes. Si votre <strong>héros principal</strong> s'y trouvait, vous êtes éliminé ; un héros secondaire retourne en réserve. Vous êtes aussi éliminé si vous n'avez plus aucune planète.</li>
                 <li>Une flotte en route vers un système disparu (ou partie d'un système disparu) est détruite à l'arrivée ; si votre héros principal est à bord, vous êtes éliminé.</li>
+                <li>La vue d'ensemble affiche en permanence le <strong>nombre de survivants</strong>.</li>
             </ul>
-            <p><strong>Victoire</strong> : être le dernier joueur encore en jeu. La partie s'arrête dès qu'il ne reste qu'un survivant. Si plusieurs joueurs sont encore en jeu au 40<sup>e</sup> jour, le serveur se termine sans vainqueur.</p>
+            <p><strong>Victoire</strong> : être le dernier joueur encore en jeu, une fois les inscriptions fermées. La partie s'arrête dès qu'il ne reste qu'un survivant. Si les derniers joueurs tombent en même temps, le dernier éliminé gagne. S'il reste plusieurs survivants à la date de fin, le mieux classé l'emporte.</p>
 
             <h2 id="paid-server">Paid Server (compétitif payant)</h2>
             <p>Serveur payant : l'inscription coûte <strong>5&nbsp;€</strong>, payés une seule fois via Stripe pour ce serveur précis (un autre serveur payant se paie à part). Il faut un compte complet, pas un compte invité. Dans la liste des serveurs, il porte le badge « 💳 Payant 5 € ». 100&nbsp;% PvP, aucun Cthulhu. Durée 60 jours.</p>
+            <p><strong>Achat définitif</strong> : l'inscription est un accès numérique, ouvert dès le paiement. Elle n'est <strong>pas remboursable</strong>, y compris si vous êtes éliminé ou si vous quittez le serveur.</p>
             <p><strong>Victoire</strong> : à la fin, le joueur encore en jeu qui a le meilleur <strong>score pondéré</strong> gagne.</p>
             <ul>
                 <li>Score pondéré = points du classement + 2 × points de guerre (PDG).</li>
@@ -3794,6 +3830,9 @@ articles:
 
             <h2 id="fin-de-serveur">Fin de serveur et archivage</h2>
             <p>Quand un serveur ferme, vos <strong>statistiques finales</strong> (points, héros, succès de VIP, victoires, etc.) sont archivées sur votre <strong>compte joueur</strong>. Votre commandeur (le personnage de cette partie) est supprimé, mais votre historique reste.</p>
+            <p>Chaque serveur terminé a son <strong>bilan</strong> : vainqueur, classement final, chiffres de la partie (joueurs, éliminés, batailles, invasions), distinctions, votre résultat personnel et, selon le mode, l'ordre des éliminations (Battle Royale), la chaîne des VIP (Search &amp; Destroy) ou le tableau des scores (Domination). Il s'ouvre depuis « Parties terminées » sur la page des serveurs, ou depuis votre profil de carrière.</p>
+            <p>Le bilan montre aussi les planètes capturées et la puissance détruite sur le serveur, votre plus grosse bataille et vos pillages, de nouvelles distinctions (pilleur, rempart, survivant) et, selon le mode : les survivants après chaque anneau et la carte de la galaxie à la clôture (Battle Royale), la course au score et la planète la plus disputée (Domination), ou le bilan de la guerre contre les Cthulhu (modes PvE). Le bouton « Image à partager » en fait une image à poster sur Discord. Remporter un Battle Royale, un Search &amp; Destroy ou une Domination débloque un <strong>succès de carrière</strong> propre au mode.</p>
+            <p>À la fermeture, les 3 premiers joueurs du classement et les membres des 3 premières alliances reçoivent une <strong>médaille</strong> d'or, d'argent ou de bronze (voir <em>Les classements</em>) : le bilan les affiche, et elles restent sur votre profil. Quand le mode désigne une alliance victorieuse, ses membres présents depuis au moins 7 jours sont vainqueurs eux aussi : badge <strong>Vainqueur</strong>, succès <strong>Empereur</strong> et succès du mode.</p>
 
     cthulhus:
         title: "La menace Cthulhu"
@@ -3899,6 +3938,7 @@ articles:
                 <li>la <strong>Menace de l'univers</strong> recule de <strong>50 points</strong>, ce qui retarde la prochaine prophétie de Cthulhu (voir l'article <em>Les prophéties de Cthulhu</em>).</li>
             </ul>
             <p>Une planète ainsi libérée est <strong>protégée 72 heures</strong> : la ruche ne peut ni la recoloniser ni y faire éruption pendant ce délai.</p>
+            <p>Pendant votre protection de débutant, envahir une base de la ruche vous la fait perdre, comme toute mission offensive : le jeu vous demande confirmation avant l'envoi (ou avant l'invasion depuis l'orbite).</p>
             <ul>
                 <li>Si la planète libérée était à l'origine une planète de joueur (capturée par la ruche, convertie après une invasion perdue, abandonnée, ou née d'une expansion ou d'une éruption), elle reste colonisable, et votre rapport de libération vous donne la date limite pour y envoyer un colonisateur.</li>
                 <li>Les avant-postes d'origine de la ruche (« Cthulhu I » à « V »), eux, restent inexploitables une fois libérés : la planète reste libre, mais vous ne pouvez pas y envoyer de colonisateur, et aucune date limite n'est annoncée.</li>
@@ -3944,11 +3984,36 @@ articles:
                 <li><strong>Placement mémorisé</strong> : votre disposition (tours, murs, barbelés) est sauvegardée pour chaque serveur et re-proposée au début de chaque partie.</li>
                 <li>Les grosses vagues arrivent <strong>par groupes</strong> (jusqu'à 20 monstres simultanés) : une vague finit d'apparaître en 2 minutes environ.</li>
                 <li><strong>Défaite immédiate</strong> : si tous les ennemis d'une vague franchissent vos défenses et atteignent le QG, la partie est perdue sur-le-champ. Impossible de gagner sans poser de défenses efficaces.</li>
-                <li>Entre les vagues, les travailleurs réparent automatiquement les tourelles endommagées.</li>
+                <li>Entre les vagues, les tours endommagées ne se réparent pas seules : il faut une Usine lourde debout sur la carte, qui leur rend 20&nbsp;% de leurs PV.</li>
                 <li>Vitesse réglable de ×1 à ×10, avec pause possible.</li>
                 <li><strong>Enchaîner les vagues</strong> : une option de la barre supérieure lance automatiquement la vague suivante dès la fin de chaque vague, sans repasser par la préparation et en conservant votre vitesse, jusqu'à la victoire ou la défaite. Désactivez-la en cours de vague pour retrouver la pause de préparation à la fin de celle-ci. Indisponible dans le tutoriel.</li>
                 <li>Le nombre de vagues dépend de votre menace : menace ÷ 10 (arrondi à l'inférieur) + 3, avec 2 vagues de moins en Facile (2 au minimum) et 2 de plus en Difficile, <strong>20 au maximum</strong>. Exemple : à 100 de menace, 13 vagues en Normal. Les vagues sont de plus en plus intenses.</li>
                 <li><strong>Interface</strong> : une barre en haut, sur toute la largeur (points de vie du QG, compteur de vagues, score, bouton « Démarrer », et à droite les icônes son, musique, infos unités, grille et enchaînement des vagues), et un panneau « Unités » à droite qui présente chaque unité (icône, nom, stock, caractéristiques). Pendant la partie, ni menu latéral ni bas de page : toute la largeur de l'écran est dédiée à la carte.</li>
+            </ul>
+
+            <h3>Les bâtiments de votre planète sur la carte</h3>
+            <p>Huit bâtiments de la planète attaquée apparaissent sur la carte s'ils y sont construits. Chacun occupe 3 × 3 cases et a <strong>200 PV + 50 par niveau</strong>. Tant qu'il tient debout, il vous aide ; détruit, son bonus s'arrête aussitôt et ne revient pas de la partie.</p>
+            <table>
+                <thead>
+                    <tr><th>Bâtiment</th><th>Effet tant qu'il est debout</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Caserne</td><td>Envoie 3 Légionnaires par niveau à chaque vague (30 au plus).</td></tr>
+                    <tr><td>Fort défensif</td><td>Envoie 1 Mecha par niveau à chaque vague (10 au plus).</td></tr>
+                    <tr><td>Usine d'armement</td><td>+10 murs en réserve. Si elle tombe, les murs encore en réserve sont perdus (10 au plus) ; ceux déjà posés restent.</td></tr>
+                    <tr><td>Usine lourde</td><td>Entre deux vagues, les tours endommagées regagnent 20&nbsp;% de leurs PV.</td></tr>
+                    <tr><td>Centre de recherche</td><td>Dégâts des tours +10&nbsp;%.</td></tr>
+                    <tr><td>Radar au sol</td><td>Portée des tours +10&nbsp;%.</td></tr>
+                    <tr><td>Brouilleur de radar</td><td>Ennemis ralentis de 10&nbsp;%.</td></tr>
+                    <tr><td>Base nucléaire</td><td>Rend la frappe orbitale à chaque fin de vague.</td></tr>
+                </tbody>
+            </table>
+            <ul>
+                <li><strong>Renforts</strong> : les Légionnaires et les Mechas sortis de la Caserne et du Fort défensif marchent vers les monstres et se battent seuls. Ils ont les caractéristiques de la tour du même nom, ne coûtent rien et disparaissent à la fin de la vague ; les suivants sortent à la vague d'après. Les monstres s'arrêtent pour les combattre.</li>
+                <li><strong>Cibles</strong> : les <strong>Guetteurs</strong> et les <strong>Shoggoths</strong> visent d'abord le bâtiment le plus proche, puis le suivant, et le QG seulement quand il n'en reste plus. Les autres monstres vont au QG, mais frappent en passant tout bâtiment à leur portée.</li>
+                <li><strong>Coût</strong> : chaque bâtiment détruit retire <strong>5&nbsp;%</strong> de l'uranium gagné, en victoire comme en défaite. Rien n'est détruit sur votre planète : les bâtiments reviennent intacts à la partie suivante.</li>
+                <li><strong>Déplacement</strong> : en préparation, touchez un bâtiment intact puis une case libre pour le déplacer. Sa place est retenue pour les parties suivantes. On ne pose rien sur un bâtiment, ni sur sa ruine.</li>
+                <li><strong>Frappe orbitale</strong> : elle ne sert qu'<strong>une fois par partie</strong>. Avec une Base nucléaire debout, elle revient à chaque fin de vague (une seule en main à la fois).</li>
             </ul>
 
             <h3>Vos unités pour le TD</h3>
@@ -4007,7 +4072,7 @@ articles:
         related: "game_modes,cthulhus,alliance_arena,cthulhu_prophecies"
         body: |
             <h2 id="principe">Principe</h2>
-            <p>Sur les serveurs <strong>Long Run</strong> et <strong>Short Run</strong>, deux événements reviennent à dates fixes : l'<strong>Attaque Cthulhu</strong> et l'<strong>Arène d'alliance</strong>. Leur calendrier est calculé une fois pour toutes à l'ouverture du serveur, sans hasard : en connaissant la date d'ouverture de votre serveur, vous pouvez prévoir chacun d'eux.</p>
+            <p>Sur les serveurs <strong>Long Run</strong> et <strong>Short Run</strong>, deux événements majeurs reviennent à dates fixes : l'<strong>Attaque Cthulhu</strong> et l'<strong>Arène d'alliance</strong>. Leur calendrier est calculé une fois pour toutes à l'ouverture du serveur, sans hasard : en connaissant la date d'ouverture de votre serveur, vous pouvez prévoir chacun d'eux.</p>
             <p>Il n'y a pas d'événement saisonnier (fêtes, saisons de l'année).</p>
             <p>Sur les serveurs <strong>Cthulhu</strong>, <strong>Long Run</strong> et <strong>Short Run</strong>, la ruche déclenche aussi ses <strong>prophéties</strong> et ses blocus. Ceux-là ne suivent pas un calendrier fixe mais une jauge de menace : voir l'article <em>Les prophéties de Cthulhu</em>.</p>
 
@@ -4019,8 +4084,14 @@ articles:
                 <tbody>
                     <tr><td><strong>Attaque Cthulhu</strong></td><td>72 heures, la première fois 7 jours après l'ouverture du serveur, puis tous les 21 jours (jours 7, 28, 49, 70…)</td><td>Seule période où les Cthulhu lancent leurs hordes contre vos planètes.</td></tr>
                     <tr><td><strong>Arène d'alliance</strong></td><td>Tous les 3 jours à partir du lendemain de l'ouverture : inscriptions à 08:00, combats à 19:00 (heure de Paris)</td><td>Tournoi entre alliances, sans aucune perte réelle.</td></tr>
+                    <tr><td><strong>Recyclage</strong></td><td>24 heures, la première fois 5 jours après l'ouverture, puis tous les 10 jours</td><td>Le recyclage rapporte le <strong>double</strong> (dans la limite de la soute).</td></tr>
+                    <tr><td><strong>Pillards</strong></td><td>24 heures, dès le jour 3, puis tous les 14 jours</td><td>Le butin d'un raid réussi augmente de <strong>50&nbsp;%</strong> (dans la limite de la soute).</td></tr>
+                    <tr><td><strong>Production d'armée</strong></td><td>48 heures, dès le jour 10, puis tous les 14 jours</td><td>Vaisseaux et troupes (légionnaires, chars, scientifiques) lancés pendant l'événement se construisent <strong>deux fois plus vite</strong>.</td></tr>
+                    <tr><td><strong>Destruction de flotte</strong></td><td>48 heures, dès le jour 17, puis tous les 30 jours</td><td>Les combats spatiaux laissent <strong>deux fois plus de débris</strong>.</td></tr>
+                    <tr><td><strong>Guerre totale</strong></td><td>48 heures, dès le jour 30, puis tous les 45 jours</td><td>Les points de guerre gagnés au combat sont <strong>doublés</strong>.</td></tr>
                 </tbody>
             </table>
+            <p>L'événement en cours, ou le prochain, s'affiche en haut de la <strong>vue d'ensemble</strong> avec son compte à rebours, et il est annoncé sur Discord la veille et à son début. Une production lancée pendant « Production d'armée » garde sa durée réduite même si l'événement se termine avant elle.</p>
 
             <h3>Attaque Cthulhu</h3>
             <p>Sur un serveur Long Run ou Short Run, les Cthulhu ne lancent aucune horde en dehors de ces fenêtres de 72 heures. Pendant la fenêtre, ils attaquent comme sur un serveur Cthulhu, au rythme de votre difficulté PvE :</p>
@@ -4320,6 +4391,82 @@ articles:
                 <li>Pas assez de flotte pour attaquer une horde ? Une <strong>victoire au Tower Defense</strong> pendant le blocus rapporte aussi des points à votre alliance.</li>
             </ul>
 
+    random_events:
+        title: "Évènements aléatoires"
+        category: "events"
+        order: 6
+        tags: "evenement,aleatoire,gisement,comete,marchand,epidemie,epave,signal,detresse,convoi,piege,meteorite"
+        summary: "Gisement, marchand, épidémie, épave, signal de détresse… Sept évènements peuvent toucher votre empire. Ce que chacun donne ou coûte, et le temps que vous avez pour agir."
+        related: "events,recycling,reports,notifications"
+        body: |
+            <h2 id="principe">Principe</h2>
+            <p>De temps en temps, il arrive quelque chose à votre empire : une bonne surprise, un choix à faire ou un danger à parer. Vous en recevez <strong>un tous les 2 jours en moyenne</strong>, à une heure imprévisible, et <strong>jamais deux à la fois</strong>.</p>
+            <ul>
+                <li>Ces évènements existent sur les serveurs <strong>Cthulhu</strong>, <strong>Long Run</strong> et <strong>Short Run</strong>.</li>
+                <li>Il faut vous être connecté dans les dernières <strong>48 heures</strong> et posséder au moins une planète (une lune ne compte pas).</li>
+                <li>Chaque évènement arrive par un <strong>rapport</strong>, onglet <strong>Autre</strong>. S'il attend quelque chose de vous, le rapport indique l'échéance, et une notification part si vous les avez activées. Il n'y a pas de rappel.</li>
+                <li>Les gains se comptent en <strong>heures de production</strong> : ils suivent la taille de votre empire.</li>
+            </ul>
+
+            <h2 id="liste">Les sept évènements</h2>
+            <table>
+                <tr><th>Évènement</th><th>Ce qui se passe</th><th>Délai</th></tr>
+                <tr><td><strong>Gisement affleurant</strong></td><td>+8 h de production de niobium</td><td>Aucun, c'est immédiat</td></tr>
+                <tr><td><strong>Comète de glace</strong></td><td>+8 h de production d'eau</td><td>Aucun, c'est immédiat</td></tr>
+                <tr><td><strong>Marchand de passage</strong></td><td>Un échange niobium ↔ eau, à accepter ou à refuser</td><td>24 h</td></tr>
+                <tr><td><strong>Épidémie</strong></td><td>Payer des soins, ou perdre des travailleurs</td><td>24 h</td></tr>
+                <tr><td><strong>Épave à la dérive</strong></td><td>12 h de production à recycler, pour vous seul</td><td>48 h</td></tr>
+                <tr><td><strong>Signal de détresse</strong></td><td>Un convoi à sauver… ou un piège</td><td>24 h</td></tr>
+                <tr><td><strong>Pluie de météorites</strong></td><td>10&nbsp;% de vaisseaux perdus dans vos flottes restées en orbite</td><td>12 h</td></tr>
+            </table>
+            <p>Le gisement va à la planète dont le stock de niobium est le moins rempli, la comète à celle dont le stock d'eau est le moins rempli. Ce qui ne tient pas dans le stock va dans les soutes de vos flottes en orbite ; le reste est perdu.</p>
+
+            <h2 id="marchand">Marchand de passage</h2>
+            <p>Il vous apporte la ressource qui manque le plus à l'une de vos planètes, contre l'autre. L'échange porte au plus sur <strong>12 h de production</strong>, à un taux <strong>20&nbsp;% meilleur que le marché</strong> : contre 1&nbsp;000 eau, vous recevez 3&nbsp;000 niobium.</p>
+            <ul>
+                <li>Répondez dans le rapport : <em>Accepter l'échange</em> ou <em>Refuser</em>. Refuser, ou ne pas répondre, ne coûte rien.</li>
+                <li>Si votre stock s'est rempli entre-temps, l'échange se fait <strong>au prorata de la place disponible</strong> (votre stock, puis les soutes de vos flottes en orbite) : vous recevez moins et vous payez moins. Rien n'est payé pour une ressource perdue.</li>
+                <li>Sans aucune place, l'échange est impossible, mais l'offre reste ouverte jusqu'à l'échéance : libérez de la place et réessayez.</li>
+                <li>Le marchand ne demande jamais plus que ce que la planète peut stocker.</li>
+            </ul>
+
+            <h2 id="epidemie">Épidémie</h2>
+            <p>Elle frappe votre planète la plus peuplée, si elle compte plus de 5&nbsp;000 travailleurs, et en menace <strong>10&nbsp;%</strong>.</p>
+            <ul>
+                <li><strong>Payer les soins</strong> : 5 Bitcoins par travailleur menacé, et vous n'en perdez aucun.</li>
+                <li><strong>Ne pas soigner</strong> : vous perdez 10&nbsp;% de vos travailleurs sur la planète et dans les soutes de vos flottes en orbite.</li>
+                <li><strong>Ne pas répondre</strong> sous 24 h : vous en perdez <strong>15&nbsp;%</strong>.</li>
+            </ul>
+            <p>Une épidémie ne fait jamais descendre une planète sous 5&nbsp;000 travailleurs : ce que la planète ne peut pas perdre est pris dans les soutes de vos flottes en orbite. Embarquer vos travailleurs ne les protège donc pas.</p>
+
+            <h2 id="epave">Épave à la dérive</h2>
+            <p>Une épave dérive sur un emplacement vide, dans le secteur de l'une de vos planètes. Elle contient <strong>12 h de production</strong> de niobium et d'eau de cette planète.</p>
+            <ul>
+                <li><strong>Vous seul la voyez</strong> sur la carte, et vous seul pouvez la recycler. Aucune flotte n'occupe l'emplacement quand elle apparaît.</li>
+                <li>Envoyez-y des recycleurs en mission <em>Normal</em>, avec des cargos pour la soute : le recyclage démarre à l'arrivée, comme sur des débris ordinaires.</li>
+                <li>Au bout de <strong>48 h</strong>, ce qui reste disparaît.</li>
+            </ul>
+
+            <h2 id="signal">Signal de détresse</h2>
+            <p>Un signal est capté sur un emplacement vide d'un secteur voisin. La carte n'y montre rien, et aucune flotte n'occupe l'emplacement à ce moment-là. Vous avez 24 h pour y faire arriver une <strong>escorte</strong> : une flotte avec <strong>au moins un vaisseau de combat</strong>, qui reste en orbite. Envoyez-la en mission <em>Normal</em> : une flotte en mission <em>Décharger et revenir</em> repart aussitôt et ne déclenche rien.</p>
+            <ul>
+                <li><strong>Un vrai signal</strong> : un convoi vous rejoint. Il vaut <strong>12 h de la production de toutes vos planètes</strong> : 70&nbsp;% en cargaison, avec les cargos qui la portent offerts en plus, et 30&nbsp;% en vaisseaux de guerre que vous savez construire. Il vous attend sur place : à vous de le ramener.</li>
+                <li><strong>Un piège</strong>, une fois sur quatre : une flotte alien apparaît, égale à <strong>80&nbsp;% des vaisseaux de combat de votre escorte</strong>, mais qui vaut toujours <strong>au moins la moitié du convoi promis</strong>. Un seul chasseur ne suffit donc pas : venez avec une escorte à la mesure du convoi. Le combat a lieu 5 minutes plus tard. Une victoire rapporte des débris et des points de guerre, mais pas de convoi.</li>
+            </ul>
+            <p><strong>Lire l'indice</strong> : le rapport signale parfois que le signal est étrange. Tous les pièges portent cet indice, mais aussi un vrai signal sur trois : un signal étrange est donc un piège une fois sur deux. Sans indice, il n'y a pas de piège.</p>
+            <p><strong>Envoyer une sonde</strong> : une flotte avec une sonde et sans vaisseau de combat vous révèle, par un rapport, s'il s'agit d'un convoi ou d'un piège. Le signal reste ouvert : il faut encore envoyer l'escorte avant l'échéance.</p>
+
+            <h2 id="meteorites">Pluie de météorites</h2>
+            <p>Elle vise la planète où vos flottes en orbite comptent le plus de vaisseaux, jamais une lune. Au bout de <strong>12 h</strong>, chacune de vos flottes encore en orbite perd <strong>10&nbsp;%</strong> de ses vaisseaux, type par type, arrondi au plus proche : un type dont vous avez moins de 5 vaisseaux ne perd rien. La cargaison qui ne tient plus en soute est perdue.</p>
+            <p><strong>Pour l'éviter</strong>, éloignez vos flottes avant l'échéance. Les flottes en vol, les vaisseaux au sol et les flottes des autres joueurs ne sont pas touchés.</p>
+
+            <h2 id="debutant">Règles particulières</h2>
+            <ul>
+                <li><strong>Débutant protégé</strong> : tant que dure votre protection, vous ne recevez que des évènements favorables (gisement, comète, marchand, épave, et signal de détresse sans piège).</li>
+                <li><strong>Héros en prison</strong> : vous pouvez quand même répondre à un marchand ou à une épidémie.</li>
+                <li><strong>Planète perdue</strong> avant la fin : un marchand, une épidémie ou une pluie de météorites s'y arrête sans effet, pour vous comme pour le nouveau propriétaire.</li>
+            </ul>
+
     notifications:
         title: "Notifications push"
         category: "beginner"
@@ -4335,13 +4482,13 @@ articles:
             <p>Sur la page Notifications, les types sont rangés en cinq groupes :</p>
             <ul>
                 <li><strong>Production &amp; Recherche</strong> — Recherche terminée ; Bâtiment terminé (votre file de construction est vide) ; Production terminée (votre file de vaisseaux ou de défenses est vide).</li>
-                <li><strong>Flottes</strong> — Flotte arrivée à destination ; Flotte en combat (une de vos flottes est engagée dans un combat) ; Flotte ennemie en approche (une flotte hostile vient d'être lancée vers une de vos planètes).</li>
+                <li><strong>Flottes</strong> — Flotte arrivée à destination ; Flotte en combat (une de vos flottes est engagée dans un combat) ; Flotte ennemie en approche (une flotte hostile vient d'être lancée vers une de vos planètes, dans un secteur couvert par un radar ami).</li>
                 <li><strong>Planètes</strong> — Planète sous attaque (une flotte arrive pour piller ou envahir) ; Planète sous embargo ; Frappe nucléaire reçue ; Attaque Cthulhu ; Espionnage détecté.</li>
                 <li><strong>Alliance</strong> — Alliance en guerre ; Message d'alliance.</li>
                 <li><strong>Personnel</strong> — Nouveau message privé ; Héros capturé ; Héros libéré.</li>
             </ul>
-            <p>Chaque type s'active ou se coupe <strong>individuellement</strong>. Deux alertes n'ont pas d'interrupteur à elles : <strong>Planète capturée</strong> est toujours envoyée, et le rappel <strong>Bonus de connexion disponible</strong> (une fois par jour au plus) ne se coupe qu'avec <em>Tout désactiver</em>.</p>
-            <p>« Flotte ennemie en approche » ignore les flottes de votre alliance et celles d'une alliance avec qui vous avez une alliance défensive, un pacte de non-agression ou un accord de paix.</p>
+            <p>Chaque type s'active ou se coupe <strong>individuellement</strong>. Trois alertes n'ont pas d'interrupteur à elles : <strong>Planète capturée</strong> est toujours envoyée, et le rappel <strong>Bonus de connexion disponible</strong> (une fois par jour au plus) ne se coupe qu'avec <em>Tout désactiver</em>. Les <strong>évènements aléatoires</strong> qui attendent quelque chose de vous sont signalés dès que vous avez activé les notifications.</p>
+            <p>« Flotte ennemie en approche » ignore les flottes de votre alliance et celles d'une alliance avec qui vous avez une alliance défensive, un pacte de non-agression ou un accord de paix. Elle ne part que si un <strong>radar ami</strong> (le vôtre, celui d'un membre de votre alliance ou d'un allié, vaisseaux radar compris) couvre le secteur de la planète visée au moment où la flotte décolle : sans radar, cette flotte n'apparaît pas non plus sur votre carte. Un radar construit après le départ ne déclenche pas d'alerte de rattrapage.</p>
 
             <h2 id="activation">Comment les activer</h2>
             <ol>
@@ -4369,7 +4516,7 @@ articles:
             <p>Dans l'application Android, la page <strong>Notifications</strong> comporte une section « Notifications de cet appareil » : activez ou désactivez à tout moment les notifications push du téléphone. Si elles sont bloquées, le bouton <strong>Ouvrir les réglages</strong> vous mène directement aux réglages du téléphone. Vos choix par type de notification valent pour tous vos appareils, sur le serveur où vous jouez.</p>
 
             <h2 id="discord">Sur Discord</h2>
-            <p>Si votre compte Discord est lié (<strong>Mes options</strong>), l'alerte <strong>Flotte ennemie en approche</strong> vous arrive aussi en message privé sur Discord, avec l'heure d'arrivée et un lien vers la planète. Au plus un message par planète toutes les 30 minutes : une attaque à plusieurs flottes ne vous inonde pas. Il faut être membre du <a href="https://discord.gg/bpwWyS8" target="_blank" rel="noopener">Discord d'Area Universe</a> et accepter les messages privés de ses membres. L'option est activée par défaut et se coupe dans la section <strong>Discord</strong> des préférences de notification.</p>
+            <p>Si votre compte Discord est lié (<strong>Mes options</strong>), l'alerte <strong>Flotte ennemie en approche</strong> vous arrive aussi en message privé sur Discord, aux mêmes conditions (radar compris), avec l'heure d'arrivée et un lien vers la planète. Au plus un message par planète toutes les 30 minutes : une attaque à plusieurs flottes ne vous inonde pas. Il faut être membre du <a href="https://discord.gg/bpwWyS8" target="_blank" rel="noopener">Discord d'Area Universe</a> et accepter les messages privés de ses membres. L'option est activée par défaut et se coupe dans la section <strong>Discord</strong> des préférences de notification.</p>
 
     glossary:
         title: "Glossaire"
@@ -4400,7 +4547,7 @@ articles:
                 <tr><td><strong>Lunar</strong> (parfois appelé Moon Maker)</td><td>Vaisseau qui crée une lune sur un emplacement vide contenant au moins 2 millions de niobium et 2 millions d'eau en débris.</td></tr>
                 <tr><td><strong>Marchand</strong></td><td>PNJ sur la carte qui achète vos ressources contre des Bitcoins ; une vente livrée par une flotte rapporte aussi 1 Point de Guerre pour 5&nbsp;000 Bitcoins de valeur de base.</td></tr>
                 <tr><td><strong>Niveau</strong></td><td>De 2 à 40, il monte avec votre expérience, qui grandit avec votre score ; il ne redescend jamais. Il fixe le plancher du bonus de connexion.</td></tr>
-                <tr><td><strong>Objectifs</strong></td><td>Les 3 quêtes journalières, renouvelées à chaque rapport journalier et payées en PDG ; les accomplir toutes rapporte en plus leur récompense moyenne. Page du même nom dans le menu.</td></tr>
+                <tr><td><strong>Objectifs</strong></td><td>Les 3 quêtes journalières, renouvelées à chaque rapport journalier et payées en PDG ; les accomplir toutes rapporte en plus leur récompense moyenne. Page du même nom, accessible depuis la Vue d'ensemble (ligne « Vos objectifs »).</td></tr>
                 <tr><td><strong>PDG</strong></td><td>Points De Guerre. Gagnés surtout au combat (et par les objectifs quotidiens, l'arène, la prison, la vente aux marchands). Se dépensent sur la page Objectifs (Bitcoins, Légionnaires, travailleurs), pour des vaisseaux d'élite, la Ville flottante, la Station orbitale et la recherche Expansion territoriale.</td></tr>
                 <tr><td><strong>Pilote automatique</strong></td><td>Mode muet qui prend le relais d'un compte inscrit absent depuis 8 jours : il poursuit constructions et recherches, ne bouge aucune flotte, et vous rend la main dès votre retour.</td></tr>
                 <tr><td><strong>Planète active</strong></td><td>La planète actuellement sélectionnée. Toutes vos actions s'y appliquent.</td></tr>
@@ -4436,6 +4583,7 @@ articles:
             <p><strong>Attention : c'est un abandon définitif de compte.</strong> Vos données personnelles sont supprimées ou anonymisées immédiatement :</p>
             <ul>
                 <li>e-mail, mot de passe et pseudo ;</li>
+                <li>avatar envoyé : l'image est effacée et vos commandants reprennent l'avatar par défaut ;</li>
                 <li>identifiants Google, Discord ou LinkedIn, liaison Google Play Jeux et adresse de portefeuille ;</li>
                 <li>adresse IP, empreinte technique et fuseau horaire ;</li>
                 <li>sessions, jetons de connexion et jetons de notification ;</li>
@@ -4449,6 +4597,7 @@ articles:
             <p>Pour préserver l'équilibre du jeu, vos commandants, planètes et flottes continuent d'exister, confiés à un bot muet. Vos commandants, vos héros et vos planètes sont renommés « Bot- » suivi d'un numéro, sans aucun lien avec votre identité ; ce nom remplace aussi le vôtre dans les classements et les archives des serveurs terminés.</p>
             <p>Les messages publics écrits dans les salons sont conservés et apparaissent désormais sous ce nom « Bot-… ».</p>
             <p>L'historique de paiement est conservé (obligation légale comptable), lui aussi dissocié de votre identité.</p>
+            <p>L'historique de vos gains de tokens est conservé lui aussi, dissocié de votre identité : il sert à retracer un gain ou un abus.</p>
 
     achievements:
         title: "Succès"
@@ -4474,7 +4623,7 @@ articles:
             <tr><td>Geôlier</td><td>Capturer un héros ennemi</td><td>50</td></tr>
             <tr><td>Chasseur de Cthulhu</td><td>Gagner une partie du Tower Defense</td><td>50</td></tr>
             <tr><td>Élite</td><td>Finir dans le top 10 d'un serveur</td><td>100</td></tr>
-            <tr><td>Empereur</td><td>Remporter un serveur</td><td>200</td></tr>
+            <tr><td>Empereur</td><td>Remporter un serveur, seul ou avec son alliance (membre depuis au moins 7 jours)</td><td>200</td></tr>
             <tr><td>Un succès caché</td><td>À découvrir en jouant</td><td>50</td></tr>
             </table>
             <p>« Savant » ne peut pas se gagner sur les serveurs où toutes les recherches sont débloquées dès le départ. Une lune compte comme une planète pour « Colon ».</p>
@@ -4489,6 +4638,7 @@ articles:
             <li>Le bouton <strong>« Play Jeux »</strong> de l'écran de connexion rouvre le compte lié. Vous déconnecter coupe l'ouverture automatique sur cet appareil : c'est alors ce bouton qui rouvre le compte.</li>
             </ul>
             <p>Un profil Google Play Jeux ne se lie qu'à un seul compte Area, et un compte qu'à un seul profil. Lier votre compte depuis votre profil reprend le profil Google Play Jeux à l'autre compte auquel il était lié, s'il y en avait un.</p>
+            <p><strong>Sur Discord</strong> : six succès de prestige donnent un rôle sur le Discord d'Area Universe — Empereur, Élite, Dernier debout, Intouchable, Dominateur et Vétéran III. Liez votre compte Discord dans Mes options et cochez « Afficher mes alliances et mes succès de prestige sur Discord » : le rôle arrive en quelques minutes, et disparaît si vous décochez la case.</p>
     faq:
         title: "Questions fréquentes : compte, appareils et aide"
         category: "beginner"
@@ -4526,7 +4676,8 @@ articles:
 
             <h2 id="pseudo">Changer de pseudo</h2>
             <p>Votre pseudo est celui de votre commandant : il est <strong>propre à chaque serveur</strong>. Pour le changer, ouvrez <strong>Préférences</strong>, section <strong>Identité</strong>, champ <strong>Pseudonyme</strong> (3 à 15 caractères ; la première lettre est mise en majuscule), puis <strong>Sauvegarder</strong>. Le changement est immédiat et possible à tout moment, à condition que ce pseudo ne soit pas déjà pris sur le serveur. Il faut avoir créé votre héros pour pouvoir sauvegarder.</p>
-            <p>Votre identifiant de connexion, lui, est votre adresse e-mail. Elle se change dans <strong>Options</strong> (page « Mes options », Changer l'email) : un lien de confirmation part à la nouvelle adresse, et l'ancienne reste active tant que vous n'avez pas cliqué dessus. Le mot de passe se change au même endroit.</p>
+            <p>Votre identifiant de connexion, lui, est votre adresse e-mail. Elle se change dans <strong>Options</strong> (page « Mes options », Changer l'email) : un lien de confirmation part à la nouvelle adresse, et l'ancienne reste active tant que vous n'avez pas confirmé le changement. Le lien est valable 48 heures. Il ouvre une page, dans le navigateur ou dans l'application, où vous appuyez sur <strong>Confirmer</strong>, connecté à votre compte : si vous ne l'êtes pas, la page propose de vous connecter, puis vous ramène sur elle.</p>
+            <p>Le mot de passe se change au même endroit. Un mot de passe actuel incorrect est refusé, avec un message. Le changement déconnecte vos autres appareils ; celui que vous utilisez, navigateur ou application mobile, reste connecté.</p>
 
             <h2 id="contact">Contacter l'équipe</h2>
             <ul>
@@ -4551,7 +4702,7 @@ articles:
             <h2 id="compte-supprime">Récupérer un compte supprimé</h2>
             <p>Aucune fonction du jeu ne permet de récupérer un compte supprimé : la <a href="/wiki/account_deletion">suppression de compte</a> est définitive et vos données personnelles sont effacées sur-le-champ. Pour rejouer, créez un nouveau compte. Si vous pensez qu'il y a eu une erreur, écrivez à <strong>support@areauniverse.com</strong>.</p>
             <p>Un compte d'essai supprimé faute d'avoir joué pendant 7 jours ne se récupère pas non plus.</p>
-            <p>Vous avez seulement oublié votre mot de passe ? Sur l'écran de connexion, touchez l'icône clé (<strong>Mot de passe oublié</strong>) et saisissez votre adresse e-mail : un lien de réinitialisation vous est envoyé.</p>
+            <p>Vous avez seulement oublié votre mot de passe ? Sur l'écran de connexion, touchez l'icône clé (<strong>Mot de passe oublié</strong>) et saisissez votre adresse e-mail : un lien de réinitialisation vous est envoyé. La réinitialisation déconnecte tous vos appareils. Elle retire aussi les connexions Discord et Google Play Jeux (et, sur un compte dont l'adresse n'a jamais été confirmée, Google et LinkedIn) : l'écran liste celles qui sont retirées, et vous pouvez les relier de nouveau : Discord depuis <strong>Mes options</strong>, Google Play Jeux depuis votre profil, Google et LinkedIn en vous connectant avec eux.</p>
 
             <h2 id="rapports">Supprimer ou archiver des rapports</h2>
             <p>Dans la page <strong>Rapport</strong>, ouvrez un rapport puis touchez <strong>Supprimer</strong> : il disparaît aussitôt, sans confirmation ni corbeille. La suppression se fait un rapport à la fois ; il n'y a ni archivage ni suppression groupée. Pour faire le ménage dans les non-lus, <strong>Marquer tout comme lu</strong> traite tous vos rapports d'un coup. Les rapports ne s'effacent pas d'eux-mêmes avec le temps.</p>
