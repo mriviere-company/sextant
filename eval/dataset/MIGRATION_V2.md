@@ -296,6 +296,23 @@ now that they left the menu) added.
 The response cache (`eval/.llm-cache`) was not committed and did not survive the move to a
 new machine: every call of this update is new.
 
+Outcome (`work/v2/reassessments_6867492.jsonl`): of the 208 candidates re-assessed, **51 get
+a regenerated answer** and 157 hold (re-assessment and both strict checks). Of the 51:
+
+- **15 unanswerable questions now have an answer** (q167 and 14 of the November top-up,
+  q290 to q323): the new articles and the rewritten sections cover them. One answerable
+  question became unanswerable. 21 unanswerable questions remain, 6.5 % of the set, below the
+  plan's ~15 %: a new top-up is due, after this review.
+- **9 decisions taken on v2 are voided**, their answer having changed: q016, q023, q024,
+  q028, q032, q040, q055, q060, q071; and 4 carried answers go back to revalidation.
+- **19 regenerated answers are contested** by the strict check (6 by both models: q060,
+  q144, q268, q274, q307, q311; 13 by flash only). Their card names the contested claims for
+  the reviewer.
+
+Status: 51 carried, 108 to revalidate, 164 to review. The production wiki (build of
+2026-12-29 03:26 UTC) serves exactly this corpus: 462 articles of 462 identical, title and
+body.
+
 ## Models (2026-11-20, before steps 4 and the answer check ran)
 
 Steps 1 to 3 ran with `deepseek-v4-pro` for every call. From step 4 on, each call uses the
@@ -316,7 +333,7 @@ for, and **no unanswerable question**: the 35 left are all among those to review
 cannot be measured on it yet, and the phase 2 re-run on v2, with its single test run, waits
 for the review to be completed.
 
-## Where it stands (2026-11-21, wiki `f8e93c1a`)
+## Where it stands (2026-12-29, wiki `6867492c`)
 
 - Steps 1 to 3 done: 32 sections moved, 2 removed. The re-assessment found 122 old
   reference answers contradicted by the new wiki and 25 incomplete; 41 of the 42
@@ -331,32 +348,32 @@ for the review to be completed.
   their language, about one in three was judged answerable again and dropped
   (`work/v2/topup_tried.json`: 52 ideas tried, 35 kept). The stage ran three times, each
   run drawing only ideas not tried before; 13 untried ideas remain.
-- **323 candidates: 55 carried, 104 to revalidate (4 already done on v2), 164 to review**
-  (129 never reviewed, 35 new); 35 unanswerable (34 of the new ones and q167). Reasons for revalidation: `answer_contradicted` 43, `answer_not_verified` 27,
-  `now_answerable` 21, `answer_incomplete` 11, `renamed_terms` 2, and one each of
-  `now_unanswerable`, `question_invalid`, `source_removed`, `rejected_wrong_answer`.
+- On `6867492c` (December updates and second audit), 51 answers regenerated, 15 of them
+  for questions that were unanswerable; 21 unanswerable questions remain, a top-up is due.
+- **323 candidates: 51 carried, 108 to revalidate (46 already done on v2), 164 to review**.
+  Reasons for revalidation: `answer_contradicted` 42, `wiki_updated` 28,
+  `answer_not_verified` 27, `now_answerable` 21, `answer_incomplete` 11, `renamed_terms` 2,
+  and one each of `rejected_wrong_answer`, `question_invalid`, `now_unanswerable`.
 - Served answers against the wiki: [`eval/results/v2_answer_consistency.md`](../results/v2_answer_consistency.md)
-  (19 probes and the 154 dev questions, `deepseek-flash` answering, pro judging, wiki
-  `4da9931`). See below.
+  (26 probes and the 154 dev questions, `deepseek-flash` answering, pro judging, wiki
+  `6867492c`). See below.
 
 ## Served answers against wiki v2
 
-Run on `99afafd2`: [`eval/results/v2_answer_consistency.md`](../results/v2_answer_consistency.md)
-(24 probes, p23 and p24 added for the taxes, and the 154 dev questions; `deepseek-flash`
-answering, pro judging). No probe repeats a fact the rewrites corrected, and no served
-answer computes the alliance tax on gross income: with 50,000 Bitcoins, 20 % peace and
-10 % alliance, the system takes the peace tax first, then about 3,636 on the 40,000 left
-(p23); it says the tax is taken once (p24). Flags, read one by one:
+Run on `6867492c`: [`eval/results/v2_answer_consistency.md`](../results/v2_answer_consistency.md)
+(26 probes, p25 and p26 added for random events and the objectives line, and the 154 dev
+questions; `deepseek-flash` answering, pro judging). No probe repeats a fact the rewrites
+corrected. Flags, read one by one:
 
 | Item | Judge | Reading |
 |---|---|---|
-| `q021` | missed answer | **Right**, fifth run in a row: the system refuses; the wiki gives Tacticien +10 % in the first round, arena included. |
-| `q060` | contradicted | **Partly right**: the answer says the wiki does not detail the tournament rewards, which it does. |
-| `p23` | contradicted | **Judge error**: the answer's arithmetic is right; the worked example is not in the wiki, and the judge cannot check it. |
-| `p10` | contradicted | **Judge error**: the answer is the wiki's, and the judge's note says so. |
+| `q021` | contradicted | **Right**, sixth run in a row: the system says the wiki gives no figure for Tacticien; it gives +10 %. |
+| `q250` | missed answer | **Right**: the question assumes an "Onda" research; the wiki answers with System scanner level 5, the system refuses. |
+| `q222` | missed answer | **Right**: the wiki covers both points (recyclers, a side without weapons), the system refuses. |
+| `q246` | contradicted | **Right**: the answer gives « Loi Macron » a research-speed effect; the wiki gives it a production bonus. |
+| `q230` | contradicted | **Partly right**: an incomplete list of the ways to earn war points, not a wrong fact. |
+| `p10`, `q146` | contradicted | **Judge errors**: they object to a citation number, not to a fact. |
+| `q192`, `q290` | contradicted | **Judge errors**: the judge's own quotes back every claim it lists. |
 
-This run calls q250's refusal correct, where the previous four called it a missed answer:
-both the served answers and the judge vary from run to run, so one run is a sample, not a
-verdict on a question. Re-run on `f8e93c1a` (merchant leftovers fixed): q271 now gives the scale; new flags are
-judge errors (p22 objects to an ambiguous sentence in a right answer, q027 again to "DEFCON
-1 is a low alert").
+Served answers and the judge vary from run to run: one run is a sample, not a verdict on a
+question.

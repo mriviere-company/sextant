@@ -484,7 +484,7 @@ async function openExport() {
   let downloads = null;
   try { downloads = window.claude ? await window.claude.use("downloads") : null; } catch { downloads = null; }
   const saveBtn = $("save-file"); saveBtn.hidden = !downloads;
-  saveBtn.onclick = async () => { try { await downloads.save({ filename: "reviews.jsonl", data: $("export-text").value + "\n" }); } catch {} };
+  saveBtn.onclick = async () => { try { await downloads.save({ filename: "sextant-reviews.txt", data: $("export-text").value + "\n" }); } catch {} };
   $("export-dialog").showModal();
 }
 $("copy").addEventListener("click", () => {
